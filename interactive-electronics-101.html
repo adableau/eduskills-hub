@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Electronics 101，浏览互动教材与虚拟实验，复制教学提示词交给智能体。">
+  <meta name="theme-color" content="#332568">
+  <title>Electronics 101｜EduSkills Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css?v=20261211-interactive">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html#home" aria-label="EduSkills Hub 首页"><span class="brand-mark">E</span><span>EduSkills<span class="brand-light"> Hub</span></span></a>
+  <nav class="main-nav" id="mainNav" aria-label="主导航"><a href="index.html#all-skills">技能库</a><a href="interactive.html" aria-current="page">互动教学</a><a href="collections.html">技能组合</a><a href="guide.html">使用指南</a><a href="about.html">关于我们</a></nav>
+  <div class="top-actions"><button class="icon-btn" id="themeToggle" aria-label="切换主题" title="切换主题">◐</button><a class="btn btn-small btn-primary" href="contribute.html">提交技能 <span>↗</span></a><button class="menu-toggle" id="menuToggle" aria-label="切换导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button></div>
+</header>
+<main class="standalone-page"><div class="page-breadcrumb"><a href="index.html">首页</a> / <a href="interactive.html">互动教学</a> / Electronics 101</div><section class="section resource-detail"><div class="resource-heading"><p class="eyebrow">电路互动课程</p><h1 class="page-title">Electronics 101</h1><p>结合电路图、原理与交互场景，探索元件如何影响电路行为。</p><div class="tag-row"><span>物理 · 电子电路</span><span>中学拓展 / 职业教育 / 电子入门</span><span>以原站语言选项为准</span></div><div class="modal-actions"><a class="btn btn-primary" href="https://electronics-101-six.vercel.app/monostable" target="_blank" rel="noopener noreferrer">打开体验 ↗</a><a class="btn btn-outline" href="#teachingPrompt">获取教学提示词 ↓</a></div></div><div class="resource-columns"><div><section class="resource-panel"><h2>演示预览</h2><div class="preview-placeholder"><span aria-hidden="true">⌁</span><h3>在线交互演示</h3><p>点击后加载原站，可在本页体验。若浏览器限制嵌入或 3D 画面无法显示，请打开原站。</p><button class="btn btn-outline" id="loadPreview" data-url="https://electronics-101-six.vercel.app/monostable" data-title="Electronics 101">加载在线演示</button></div><div id="previewMount"></div><p class="resource-note">入口指向单稳态课程；如原站恢复了其他章节，请从课程目录重新选择。网页演示用于概念学习，真实接线须遵守实验室操作要求。</p></section><section class="resource-panel"><h2>如何用于课堂</h2><ol><li>课前确认资源能打开，选择一个明确的知识点。</li><li>先让学生预测，再操作、记录和比较。</li><li>用下方提示词生成任务单，结合教材复核后使用。</li></ol><a class="text-link" href="index.html#skill-formative-assessment-designer">配套技能 · 形成性评估设计 →</a></section><section class="resource-panel provenance"><h2>来源与使用说明</h2><p>页面设计署名：Dilum Sanjaya（原站标注）；其余内容署名以原站为准</p><p>本次仅收录公开学习入口；未核实可再分发的代码许可。</p><a class="text-link" href="https://electronics-101-six.vercel.app/monostable" target="_blank" rel="noopener noreferrer">查看原始来源 ↗</a><p>收录核对日期：2026-12-11。教学提示词由本站编写，资源内容以原站为准。</p></section></div><section class="resource-panel prompt-panel" id="teachingPrompt"><h2>交给智能体备课</h2><p>复制后补充学段、课时与教学目标，即可粘贴到你使用的智能体中。</p><label for="resourcePrompt">教学提示词（可直接编辑）</label><textarea id="resourcePrompt" spellcheck="false">请作为教学设计助手，围绕「Electronics 101」设计一节可实施的探究课。
+
+教学资源：https://electronics-101-six.vercel.app/monostable
+建议主题：单稳态定时电路
+
+我的教学条件
+- 学段与学生基础：[填写]
+- 本地课标与学习目标：[填写或上传]
+- 课时与设备：[填写]
+- 本次主题：[填写，可替换建议主题]
+
+请先查看资源内容。若无法联网、无法操作 3D 页面或看不到交互，请说明限制，向我索取截图或操作记录，不要声称已运行实验。
+
+设计要求
+1. 先确认该页面的电路结构及可调参数，再设计一次单稳态定时探究。让学生预测参数变化如何影响输出持续时间，再观察并记录。公式必须注明适用电路、单位和简化条件；不能在未确认电路类型时套用固定系数。虚拟观察与真实器件测量应分别标注。
+2. 按“提出问题—预测—操作—记录—解释—迁移”组织活动，标明教师与学生分别做什么以及预计时间。
+3. 一次只改变一个主要变量，提供可直接填写的观察记录表；示例数据必须明确标注为假设。
+4. 提供分层提示、常见误解和检查理解的问题，准备无法加载网页时的替代活动。
+5. 列出模型假设、适用范围、需人工核实的知识点，并保留原项目署名与链接。
+
+最终输出：一份电路导学单、变量对照表、预测与观察记录表、三道理解检查题。
+使用中文回答。</textarea><div class="modal-actions"><button class="btn btn-primary" id="copyTeachingPrompt">复制教学提示词</button><button class="btn btn-outline" id="copyResourceLink">复制资源链接</button></div><p id="copyStatus" role="status" aria-live="polite"></p></section></div></section></main><footer class="footer"><a class="brand" href="index.html#home" aria-label="EduSkills Hub 首页"><span class="brand-mark">E</span><span>EduSkills<span class="brand-light"> Hub</span></span></a><p>教育智能体技能库</p><div class="footer-links"><a href="index.html#explore">探索技能</a><a href="interactive.html">互动教学</a><a href="about.html">关于我们</a><a href="contribute.html">参与贡献</a><a href="https://github.com/adableau/eduskills-hub" target="_blank" rel="noreferrer">GitHub ↗</a></div><small>© <span id="year"></span> EduSkills Hub</small></footer>
+<script src="assets/js/common.js?v=20261211-downloads"></script>
+<script src="assets/js/interactive.js?v=20261211-interactive"></script></body></html>

@@ -31,3 +31,7 @@ The portal uses the bundled `data/skills.json` catalogue. SkillHub records have 
 `index.html` contains the catalogue. `collections.html`, `guide.html`, `about.html` and `contribute.html` are independent pages sharing `assets/js/common.js`. Legacy section hashes redirect to these pages.
 
 Run `python scripts/verify_skillhub.py` to fetch each pinned official ZIP, verify its ZIP CRC, required SKILL.md and all listed file paths, and compare file SHA-256 values with the official file-list API. This checks packaging, not execution or compatibility with every agent. The API and ZIP have different generated `_meta.json` content for three records; these metadata-only differences are recorded in `download.metadataDifferences`. All other files must match or verification fails. The script only updates the catalogue after every package succeeds.
+
+## Interactive teaching
+
+`interactive.html` lists four curated teaching resources. Each `interactive-*.html` detail has an editable Chinese teaching prompt, copy controls and original-source attribution. Livebook includes a user-provided demonstration cropped to the teaching content (chat/browser UI removed), with no audio; other sites are embedded only on demand where supported. Designed to Scale blocks embedding and therefore opens in a new tab. Third-party application code and textbooks are not mirrored.
