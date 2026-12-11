@@ -1,0 +1,1235 @@
+{
+  "version": 1,
+  "note": "本站编辑的建议学习路线；时长为阅读与练习估算，不代表完成全部外部课程或获得专业资质。",
+  "domains": [
+    {
+      "id": "skills-making",
+      "title": "Skills 制作",
+      "description": "从 B 站视频入门，亲手制作、测试并分享一个教育技能包。3 个视频，6 个实践节点。",
+      "prerequisite": "适合教师与技能初学者；先准备一个可使用 Skills 的智能体和一个具体教学需求。",
+      "color": "#8ce4d7",
+      "stages": [
+        {
+          "id": "foundation",
+          "title": "认识与体验",
+          "level": "入门",
+          "nodes": [
+            {
+              "id": "skills-making-1",
+              "title": "认识 Skill 与任务边界",
+              "goal": "分清一段提示词、技能包和工具调用各自解决什么问题。",
+              "project": "选择一个具体教学任务，写出输入、输出、使用条件和不适用情况。",
+              "minutes": 30,
+              "resources": [
+                {
+                  "kind": "B站视频",
+                  "title": "Agent Skills傻瓜式教程！26年最火AI技术就这？",
+                  "author": "程序员鱼皮",
+                  "url": "https://www.bilibili.com/video/BV1T7zzBQEaA/",
+                  "focus": "先建立概念，了解安装、使用与自建技能。"
+                },
+                {
+                  "kind": "官方规范",
+                  "title": "Agent Skills 格式规范",
+                  "url": "https://agentskills.io/specification"
+                }
+              ]
+            },
+            {
+              "id": "skills-making-2",
+              "title": "安装并体验一个技能",
+              "goal": "先使用现有技能，观察智能体怎样读取说明并调用资源。",
+              "project": "下载本站入口技能包，按所用智能体的当前说明导入；记录一次成功调用和一次未触发的情况。",
+              "minutes": 45,
+              "resources": [
+                {
+                  "kind": "B站视频",
+                  "title": "Agent Skills傻瓜式教程！26年最火AI技术就这？",
+                  "author": "程序员鱼皮",
+                  "url": "https://www.bilibili.com/video/BV1T7zzBQEaA/",
+                  "focus": "先建立概念，了解安装、使用与自建技能。"
+                },
+                {
+                  "kind": "官方规范",
+                  "title": "Agent Skills 格式规范",
+                  "url": "https://agentskills.io/specification"
+                },
+                {
+                  "kind": "本站示例",
+                  "title": "下载并了解本站入口技能包",
+                  "url": "agent.html"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "application",
+          "title": "动手制作",
+          "level": "进阶",
+          "nodes": [
+            {
+              "id": "skills-making-3",
+              "title": "写出第一个 SKILL.md",
+              "goal": "用明确的描述、步骤和输出要求组织一个小型教学技能。",
+              "project": "制作“课堂出口题”技能：输入年级、课题与目标，输出三道诊断题和判读建议；缺少目标时先追问。",
+              "minutes": 60,
+              "resources": [
+                {
+                  "kind": "B站视频",
+                  "title": "Agent Skills (Claude Skills) 详细攻略，一期视频精通",
+                  "author": "技术爬爬虾",
+                  "url": "https://www.bilibili.com/video/BV1HuiyBQE9G/",
+                  "focus": "跟着案例理解 SKILL.md、资源目录与实际调用。"
+                },
+                {
+                  "kind": "官方规范",
+                  "title": "Agent Skills 格式规范",
+                  "url": "https://agentskills.io/specification"
+                }
+              ]
+            },
+            {
+              "id": "skills-making-4",
+              "title": "加入参考资料和模板",
+              "goal": "把长资料、输出模板与可选脚本放在适合的目录中，并说明何时使用。",
+              "project": "加入 references/评价标准.md 和 assets/出口题模板.md，并在 SKILL.md 中引用。只有确实需要计算时才添加脚本。",
+              "minutes": 60,
+              "resources": [
+                {
+                  "kind": "B站视频",
+                  "title": "Agent Skills (Claude Skills) 详细攻略，一期视频精通",
+                  "author": "技术爬爬虾",
+                  "url": "https://www.bilibili.com/video/BV1HuiyBQE9G/",
+                  "focus": "跟着案例理解 SKILL.md、资源目录与实际调用。"
+                },
+                {
+                  "kind": "官方规范",
+                  "title": "Agent Skills 格式规范",
+                  "url": "https://agentskills.io/specification"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "practice",
+          "title": "测试与分享",
+          "level": "实践",
+          "nodes": [
+            {
+              "id": "skills-making-5",
+              "title": "测试触发与教学质量",
+              "goal": "用不同输入验证技能是否被正确调用，是否符合教学目标。",
+              "project": "设计正常输入、缺失信息和不适用任务三类测试；比较使用前后的输出，记录失败原因并改进。",
+              "minutes": 60,
+              "resources": [
+                {
+                  "kind": "B站视频",
+                  "title": "Agent Skills 设计哲学和实战进化",
+                  "author": "宝玉xp",
+                  "url": "https://www.bilibili.com/video/BV1HTXFBAEpF/",
+                  "focus": "完成初版后，学习拆分职责、验证和持续迭代。"
+                },
+                {
+                  "kind": "官方规范",
+                  "title": "Agent Skills 格式规范",
+                  "url": "https://agentskills.io/specification"
+                }
+              ]
+            },
+            {
+              "id": "skills-making-6",
+              "title": "打包并分享教育技能",
+              "goal": "交付别人能理解、安装和复用的技能包。",
+              "project": "打包完整目录，保留许可与来源，移除个人信息和密钥。让另一位使用者从零试用，记录版本、依赖和限制。",
+              "minutes": 45,
+              "resources": [
+                {
+                  "kind": "B站视频",
+                  "title": "Agent Skills 设计哲学和实战进化",
+                  "author": "宝玉xp",
+                  "url": "https://www.bilibili.com/video/BV1HTXFBAEpF/",
+                  "focus": "完成初版后，学习拆分职责、验证和持续迭代。"
+                },
+                {
+                  "kind": "官方规范",
+                  "title": "Agent Skills 格式规范",
+                  "url": "https://agentskills.io/specification"
+                },
+                {
+                  "kind": "提交作品",
+                  "title": "向教育智能体技能库贡献技能",
+                  "url": "contribute.html"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "kind": "B站视频",
+          "title": "Agent Skills傻瓜式教程！26年最火AI技术就这？",
+          "author": "程序员鱼皮",
+          "url": "https://www.bilibili.com/video/BV1T7zzBQEaA/",
+          "focus": "先建立概念，了解安装、使用与自建技能。"
+        },
+        {
+          "kind": "B站视频",
+          "title": "Agent Skills (Claude Skills) 详细攻略，一期视频精通",
+          "author": "技术爬爬虾",
+          "url": "https://www.bilibili.com/video/BV1HuiyBQE9G/",
+          "focus": "跟着案例理解 SKILL.md、资源目录与实际调用。"
+        },
+        {
+          "kind": "B站视频",
+          "title": "Agent Skills 设计哲学和实战进化",
+          "author": "宝玉xp",
+          "url": "https://www.bilibili.com/video/BV1HTXFBAEpF/",
+          "focus": "完成初版后，学习拆分职责、验证和持续迭代。"
+        }
+      ],
+      "videoNote": "按公开视频简介与作者资料编排，未逐集完整观看。3 个视频在多个节点复用，不是 6 节独立视频课；安装界面和目录以所用工具当前说明为准。",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "engineering",
+      "title": "AI 工程",
+      "description": "从数据与模型的基本概念出发，逐步搭建可验证的 AI 应用。",
+      "prerequisite": "适合有基础编程经验的学习者",
+      "color": "#ad91ff",
+      "stages": [
+        {
+          "id": "foundation",
+          "title": "基础认知",
+          "level": "入门",
+          "nodes": [
+            {
+              "id": "engineering-1",
+              "title": "数据与学习任务",
+              "goal": "区分分类、回归和生成任务，明确输入与输出。",
+              "project": "为一个学习场景列出输入、标签和评价方式。",
+              "minutes": 45,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "Google 机器学习速成课",
+                  "url": "https://developers.google.com/machine-learning/crash-course"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-ai-hallucination-fact-check-protocol"
+                }
+              ]
+            },
+            {
+              "id": "engineering-2",
+              "title": "模型与泛化",
+              "goal": "解释训练集、验证集和测试集的不同用途。",
+              "project": "设计一个避免同一学生数据跨集合泄漏的划分方案。",
+              "minutes": 60,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "Google 机器学习速成课",
+                  "url": "https://developers.google.com/machine-learning/crash-course"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-ai-hallucination-fact-check-protocol"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "application",
+          "title": "方法应用",
+          "level": "进阶",
+          "nodes": [
+            {
+              "id": "engineering-3",
+              "title": "神经网络与表示",
+              "goal": "用自己的话解释参数、损失和表示。",
+              "project": "画出从输入到预测再到损失计算的流程，并标注哪些值会学习。",
+              "minutes": 75,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "Google 机器学习速成课",
+                  "url": "https://developers.google.com/machine-learning/crash-course"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-ai-hallucination-fact-check-protocol"
+                },
+                {
+                  "kind": "论文",
+                  "title": "Attention Is All You Need",
+                  "url": "https://arxiv.org/abs/1706.03762"
+                }
+              ]
+            },
+            {
+              "id": "engineering-4",
+              "title": "注意力与 Transformer",
+              "goal": "建立注意力机制的直觉，识别原论文的核心问题。",
+              "project": "阅读论文摘要和模型图，整理三个理解问题及依据。",
+              "minutes": 90,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "Google 机器学习速成课",
+                  "url": "https://developers.google.com/machine-learning/crash-course"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-ai-hallucination-fact-check-protocol"
+                },
+                {
+                  "kind": "论文",
+                  "title": "Attention Is All You Need",
+                  "url": "https://arxiv.org/abs/1706.03762"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "practice",
+          "title": "实践进阶",
+          "level": "实践",
+          "nodes": [
+            {
+              "id": "engineering-5",
+              "title": "构建问答原型",
+              "goal": "把用户问题、资料和回答组织成可检查的流程。",
+              "project": "用自有材料构建一个问答原型，回答中附上资料出处。",
+              "minutes": 90,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "Google 机器学习速成课",
+                  "url": "https://developers.google.com/machine-learning/crash-course"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-ai-hallucination-fact-check-protocol"
+                }
+              ]
+            },
+            {
+              "id": "engineering-6",
+              "title": "评估与迭代",
+              "goal": "用固定样例比较版本，并报告失败情境。",
+              "project": "制作十条测试问题，记录两版输出的事实准确性和引用情况。",
+              "minutes": 120,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "Google 机器学习速成课",
+                  "url": "https://developers.google.com/machine-learning/crash-course"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-ai-hallucination-fact-check-protocol"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "teaching",
+      "title": "AI 教学设计",
+      "description": "从学习目标出发，把 AI 与互动资源融入真实课堂。",
+      "prerequisite": "适合教师与教学设计者",
+      "color": "#65dcec",
+      "stages": [
+        {
+          "id": "foundation",
+          "title": "基础认知",
+          "level": "入门",
+          "nodes": [
+            {
+              "id": "teaching-1",
+              "title": "AI 能力与边界",
+              "goal": "区分可辅助的教学任务与需要教师判断的事项。",
+              "project": "分析三条 AI 回答，标注事实核对和教学判断各在哪里发生。",
+              "minutes": 45,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "CMU 学习目标设计指南",
+                  "url": "https://www.cmu.edu/teaching/designteach/design/learningobjectives.html"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-ai-lesson-planner"
+                }
+              ]
+            },
+            {
+              "id": "teaching-2",
+              "title": "可观察的学习目标",
+              "goal": "将宽泛目标改写成可以检查的学生表现。",
+              "project": "为一节课写出三个目标及对应的理解证据。",
+              "minutes": 60,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "CMU 学习目标设计指南",
+                  "url": "https://www.cmu.edu/teaching/designteach/design/learningobjectives.html"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-ai-lesson-planner"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "application",
+          "title": "方法应用",
+          "level": "进阶",
+          "nodes": [
+            {
+              "id": "teaching-3",
+              "title": "提示词与材料",
+              "goal": "为智能体提供目标、情境、约束和可信材料。",
+              "project": "将一条模糊备课指令改成可复用提示词并比较输出。",
+              "minutes": 75,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "CMU 学习目标设计指南",
+                  "url": "https://www.cmu.edu/teaching/designteach/design/learningobjectives.html"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-ai-lesson-planner"
+                }
+              ]
+            },
+            {
+              "id": "teaching-4",
+              "title": "教学评一致性",
+              "goal": "让活动、材料和评价共同服务于学习目标。",
+              "project": "用表格检查一份教案中的目标、活动与评价是否对应。",
+              "minutes": 90,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "CMU 学习目标设计指南",
+                  "url": "https://www.cmu.edu/teaching/designteach/design/learningobjectives.html"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-ai-lesson-planner"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "practice",
+          "title": "实践进阶",
+          "level": "实践",
+          "nodes": [
+            {
+              "id": "teaching-5",
+              "title": "互动探究课堂",
+              "goal": "让学生经历预测、操作、记录与解释。",
+              "project": "选用 Livebook，编写一份等高线探究任务单。",
+              "minutes": 90,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "CMU 学习目标设计指南",
+                  "url": "https://www.cmu.edu/teaching/designteach/design/learningobjectives.html"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-ai-lesson-planner"
+                },
+                {
+                  "kind": "互动教材",
+                  "title": "Livebook 互动探究",
+                  "url": "interactive-livebook.html"
+                }
+              ]
+            },
+            {
+              "id": "teaching-6",
+              "title": "课堂实施与复盘",
+              "goal": "依据实际观察调整活动，不只评价生成内容的外观。",
+              "project": "试讲一个十分钟片段，记录困难并提出两项修改。",
+              "minutes": 120,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "CMU 学习目标设计指南",
+                  "url": "https://www.cmu.edu/teaching/designteach/design/learningobjectives.html"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-ai-lesson-planner"
+                },
+                {
+                  "kind": "互动教材",
+                  "title": "Livebook 互动探究",
+                  "url": "interactive-livebook.html"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "title": "教育研究",
+      "description": "把教学问题转化为可研究的问题，并建立可追溯的证据链。",
+      "prerequisite": "适合教师研究者与研究生",
+      "color": "#f3a6d9",
+      "stages": [
+        {
+          "id": "foundation",
+          "title": "基础认知",
+          "level": "入门",
+          "nodes": [
+            {
+              "id": "research-1",
+              "title": "研究问题与范围",
+              "goal": "明确研究对象、情境、变量和可回答的问题。",
+              "project": "把一个教学困惑改写为可研究的问题并说明范围。",
+              "minutes": 45,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "PRISMA 系统综述报告指南",
+                  "url": "https://www.prisma-statement.org/"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-literature-review-mapper"
+                }
+              ]
+            },
+            {
+              "id": "research-2",
+              "title": "检索与记录",
+              "goal": "建立可复现的检索概念、检索式和记录。",
+              "project": "为一个问题写出中英文检索词组并记录数据库和日期。",
+              "minutes": 60,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "PRISMA 系统综述报告指南",
+                  "url": "https://www.prisma-statement.org/"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-literature-review-mapper"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "application",
+          "title": "方法应用",
+          "level": "进阶",
+          "nodes": [
+            {
+              "id": "research-3",
+              "title": "筛选与证据表",
+              "goal": "依据预先定义的标准筛选并保留排除理由。",
+              "project": "对五篇文献建立证据表，区分研究设计与研究结论。",
+              "minutes": 75,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "PRISMA 系统综述报告指南",
+                  "url": "https://www.prisma-statement.org/"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-literature-review-mapper"
+                }
+              ]
+            },
+            {
+              "id": "research-4",
+              "title": "方法与局限",
+              "goal": "区分描述、关联和因果结论的证据要求。",
+              "project": "分析一篇论文的设计、样本及不可支持的推断。",
+              "minutes": 90,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "PRISMA 系统综述报告指南",
+                  "url": "https://www.prisma-statement.org/"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-literature-review-mapper"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "practice",
+          "title": "实践进阶",
+          "level": "实践",
+          "nodes": [
+            {
+              "id": "research-5",
+              "title": "小型研究方案",
+              "goal": "将问题、采样、材料、过程和分析计划衔接。",
+              "project": "撰写一页研究方案，并说明参与者信息如何保护。",
+              "minutes": 90,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "PRISMA 系统综述报告指南",
+                  "url": "https://www.prisma-statement.org/"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-literature-review-mapper"
+                }
+              ]
+            },
+            {
+              "id": "research-6",
+              "title": "综述与透明报告",
+              "goal": "区分来源事实、综合判断和待验证推测。",
+              "project": "写一份带来源及局限的短综述，附检索与筛选记录。",
+              "minutes": 120,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "PRISMA 系统综述报告指南",
+                  "url": "https://www.prisma-statement.org/"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-literature-review-mapper"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "analytics",
+      "title": "学习分析",
+      "description": "用学习数据形成可解释、可行动的教学观察。",
+      "prerequisite": "适合具有基础统计知识的教育工作者",
+      "color": "#71dfb6",
+      "stages": [
+        {
+          "id": "foundation",
+          "title": "基础认知",
+          "level": "入门",
+          "nodes": [
+            {
+              "id": "analytics-1",
+              "title": "学习证据与指标",
+              "goal": "解释行为记录、测验成绩和学习目标的关系。",
+              "project": "为一个目标选择两类证据，并写出各自的解释边界。",
+              "minutes": 45,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "SoLAR：什么是学习分析",
+                  "url": "https://www.solaresearch.org/about/what-is-learning-analytics/"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-learning-data-explainer"
+                }
+              ]
+            },
+            {
+              "id": "analytics-2",
+              "title": "数据质量与隐私",
+              "goal": "识别缺失、重复、单位混用及身份信息。",
+              "project": "用虚构数据列出字段字典，标注缺失值与隐私字段。",
+              "minutes": 60,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "SoLAR：什么是学习分析",
+                  "url": "https://www.solaresearch.org/about/what-is-learning-analytics/"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-learning-data-explainer"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "application",
+          "title": "方法应用",
+          "level": "进阶",
+          "nodes": [
+            {
+              "id": "analytics-3",
+              "title": "描述统计与分布",
+              "goal": "结合分布解释均值，避免把单个指标当作全貌。",
+              "project": "用匿名汇总数据比较两个班的分布并说明样本限制。",
+              "minutes": 75,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "SoLAR：什么是学习分析",
+                  "url": "https://www.solaresearch.org/about/what-is-learning-analytics/"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-learning-data-explainer"
+                }
+              ]
+            },
+            {
+              "id": "analytics-4",
+              "title": "可视化与解释",
+              "goal": "让图表回答明确问题，区分观察与推断。",
+              "project": "设计一张学习情况图表，写出能支持与不能支持的结论。",
+              "minutes": 90,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "SoLAR：什么是学习分析",
+                  "url": "https://www.solaresearch.org/about/what-is-learning-analytics/"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-learning-data-explainer"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "practice",
+          "title": "实践进阶",
+          "level": "实践",
+          "nodes": [
+            {
+              "id": "analytics-5",
+              "title": "学习支持建议",
+              "goal": "把分析结果转化为可由教师复核的支持建议。",
+              "project": "基于虚构错题记录提出两类补充练习并解释依据。",
+              "minutes": 90,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "SoLAR：什么是学习分析",
+                  "url": "https://www.solaresearch.org/about/what-is-learning-analytics/"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-learning-data-explainer"
+                }
+              ]
+            },
+            {
+              "id": "analytics-6",
+              "title": "分析报告与复核",
+              "goal": "形成数据来源、方法、结论与局限齐全的报告。",
+              "project": "制作一页学情报告，并请同伴检查是否存在过度推断。",
+              "minutes": 120,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "SoLAR：什么是学习分析",
+                  "url": "https://www.solaresearch.org/about/what-is-learning-analytics/"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-learning-data-explainer"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agents",
+      "title": "教育智能体",
+      "description": "把教学任务、可信知识与工具组织成可评估的智能体流程。",
+      "prerequisite": "建议先了解大模型与提示词",
+      "color": "#91b9ff",
+      "stages": [
+        {
+          "id": "foundation",
+          "title": "基础认知",
+          "level": "入门",
+          "nodes": [
+            {
+              "id": "agents-1",
+              "title": "任务与角色边界",
+              "goal": "明确智能体要完成的任务及不应自行决定的事项。",
+              "project": "为备课助手写出输入、输出、边界和失败时的处理方式。",
+              "minutes": 45,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "Google 大模型基础课程入口",
+                  "url": "https://developers.google.com/machine-learning/crash-course"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-skillhub-kg-evaluation"
+                }
+              ]
+            },
+            {
+              "id": "agents-2",
+              "title": "上下文与输出结构",
+              "goal": "选择必要资料并设计便于检查的输出结构。",
+              "project": "为一份教案定义结构化输出，并检查缺失信息。",
+              "minutes": 60,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "Google 大模型基础课程入口",
+                  "url": "https://developers.google.com/machine-learning/crash-course"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-skillhub-kg-evaluation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "application",
+          "title": "方法应用",
+          "level": "进阶",
+          "nodes": [
+            {
+              "id": "agents-3",
+              "title": "知识检索与引用",
+              "goal": "理解检索增强的作用及其仍可能出现的错误。",
+              "project": "从自有资料检索三个相关片段，核查回答是否由片段支持。",
+              "minutes": 75,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "Google 大模型基础课程入口",
+                  "url": "https://developers.google.com/machine-learning/crash-course"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-skillhub-kg-evaluation"
+                },
+                {
+                  "kind": "论文",
+                  "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+                  "url": "https://arxiv.org/abs/2005.11401"
+                }
+              ]
+            },
+            {
+              "id": "agents-4",
+              "title": "工具与操作流程",
+              "goal": "将复杂任务拆成可检查的步骤和工具输入输出。",
+              "project": "画出检索、生成、核对的流程，标出需要人判断的位置。",
+              "minutes": 90,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "Google 大模型基础课程入口",
+                  "url": "https://developers.google.com/machine-learning/crash-course"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-skillhub-kg-evaluation"
+                },
+                {
+                  "kind": "论文",
+                  "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+                  "url": "https://arxiv.org/abs/2005.11401"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "practice",
+          "title": "实践进阶",
+          "level": "实践",
+          "nodes": [
+            {
+              "id": "agents-5",
+              "title": "构建教学助手",
+              "goal": "按真实教学需求组合本库技能和资源。",
+              "project": "用本库入口 Skill 制作一个可演示的备课助手工作流。",
+              "minutes": 90,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "Google 大模型基础课程入口",
+                  "url": "https://developers.google.com/machine-learning/crash-course"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-skillhub-kg-evaluation"
+                }
+              ]
+            },
+            {
+              "id": "agents-6",
+              "title": "测试与失败分析",
+              "goal": "用正常、缺失信息和错误资料测试任务表现。",
+              "project": "建立十条测试样例，记录失败模式并修订流程。",
+              "minutes": 120,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "Google 大模型基础课程入口",
+                  "url": "https://developers.google.com/machine-learning/crash-course"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-skillhub-kg-evaluation"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assessment",
+      "title": "学习评价",
+      "description": "设计能提供学习证据的任务、反馈和评价标准。",
+      "prerequisite": "适合教师与课程设计者",
+      "color": "#ffd28a",
+      "stages": [
+        {
+          "id": "foundation",
+          "title": "基础认知",
+          "level": "入门",
+          "nodes": [
+            {
+              "id": "assessment-1",
+              "title": "评价目的",
+              "goal": "区分诊断、形成性与总结性评价的使用目的。",
+              "project": "为同一个知识点各设计一种评价情境。",
+              "minutes": 45,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "CMU：形成性与总结性评价",
+                  "url": "https://www.cmu.edu/teaching/assessment/basics/formative-summative.html"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-formative-assessment-designer"
+                }
+              ]
+            },
+            {
+              "id": "assessment-2",
+              "title": "目标与证据",
+              "goal": "把评价任务对应到具体学习目标。",
+              "project": "检查五道题分别测到了什么，是否超出教学目标。",
+              "minutes": 60,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "CMU：形成性与总结性评价",
+                  "url": "https://www.cmu.edu/teaching/assessment/basics/formative-summative.html"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-formative-assessment-designer"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "application",
+          "title": "方法应用",
+          "level": "进阶",
+          "nodes": [
+            {
+              "id": "assessment-3",
+              "title": "量规与表现等级",
+              "goal": "用可观察的特征描述不同水平。",
+              "project": "为一项探究任务写出三个维度的评分量规。",
+              "minutes": 75,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "CMU：形成性与总结性评价",
+                  "url": "https://www.cmu.edu/teaching/assessment/basics/formative-summative.html"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-formative-assessment-designer"
+                }
+              ]
+            },
+            {
+              "id": "assessment-4",
+              "title": "反馈与后续行动",
+              "goal": "让反馈指出问题及下一步学习行动。",
+              "project": "改写三条笼统评语，使其能指导学生修改。",
+              "minutes": 90,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "CMU：形成性与总结性评价",
+                  "url": "https://www.cmu.edu/teaching/assessment/basics/formative-summative.html"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-formative-assessment-designer"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "practice",
+          "title": "实践进阶",
+          "level": "实践",
+          "nodes": [
+            {
+              "id": "assessment-5",
+              "title": "随堂理解检查",
+              "goal": "用短任务识别学生思路及常见误解。",
+              "project": "设计三道随堂题，说明不同回答对应什么后续教学。",
+              "minutes": 90,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "CMU：形成性与总结性评价",
+                  "url": "https://www.cmu.edu/teaching/assessment/basics/formative-summative.html"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-formative-assessment-designer"
+                }
+              ]
+            },
+            {
+              "id": "assessment-6",
+              "title": "评价方案复核",
+              "goal": "检查公平性、可操作性和评分分歧。",
+              "project": "请两位评分者试评同一作品，记录分歧并修订量规。",
+              "minutes": 120,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "CMU：形成性与总结性评价",
+                  "url": "https://www.cmu.edu/teaching/assessment/basics/formative-summative.html"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-formative-assessment-designer"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "governance",
+      "title": "负责任的教育 AI",
+      "description": "识别教育 AI 中的隐私、公平、透明与人工复核问题。",
+      "prerequisite": "适合教师、开发者与管理者",
+      "color": "#c0b3f7",
+      "stages": [
+        {
+          "id": "foundation",
+          "title": "基础认知",
+          "level": "入门",
+          "nodes": [
+            {
+              "id": "governance-1",
+              "title": "能力限制与事实核对",
+              "goal": "识别生成内容中需要来源支持的陈述。",
+              "project": "选择一份 AI 教案，核对其中三条事实及引用。",
+              "minutes": 45,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "UNESCO：生成式 AI 教育与研究指南",
+                  "url": "https://unesdoc.unesco.org/ark:/48223/pf0000386693"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-ai-hallucination-fact-check-protocol"
+                }
+              ]
+            },
+            {
+              "id": "governance-2",
+              "title": "个人信息与最小必要",
+              "goal": "识别任务是否真正需要学生身份信息。",
+              "project": "将一个教学数据表改成只保留任务必要信息的版本。",
+              "minutes": 60,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "UNESCO：生成式 AI 教育与研究指南",
+                  "url": "https://unesdoc.unesco.org/ark:/48223/pf0000386693"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-ai-hallucination-fact-check-protocol"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "application",
+          "title": "方法应用",
+          "level": "进阶",
+          "nodes": [
+            {
+              "id": "governance-3",
+              "title": "偏差与公平",
+              "goal": "通过具体案例检查不公平表现及其影响。",
+              "project": "设计两组条件相近的案例，比较输出并解释限制。",
+              "minutes": 75,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "UNESCO：生成式 AI 教育与研究指南",
+                  "url": "https://unesdoc.unesco.org/ark:/48223/pf0000386693"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-ai-hallucination-fact-check-protocol"
+                }
+              ]
+            },
+            {
+              "id": "governance-4",
+              "title": "透明与人工复核",
+              "goal": "让使用者知道 AI 的作用、限制和复核责任。",
+              "project": "为课堂助手写一份简短说明，明确何时转交教师。",
+              "minutes": 90,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "UNESCO：生成式 AI 教育与研究指南",
+                  "url": "https://unesdoc.unesco.org/ark:/48223/pf0000386693"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-ai-hallucination-fact-check-protocol"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "practice",
+          "title": "实践进阶",
+          "level": "实践",
+          "nodes": [
+            {
+              "id": "governance-5",
+              "title": "风险场景演练",
+              "goal": "为错误材料、缺失依据和不当要求设计处理方式。",
+              "project": "测试一个教学助手遇到伪造引用时会如何回应。",
+              "minutes": 90,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "UNESCO：生成式 AI 教育与研究指南",
+                  "url": "https://unesdoc.unesco.org/ark:/48223/pf0000386693"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-ai-hallucination-fact-check-protocol"
+                }
+              ]
+            },
+            {
+              "id": "governance-6",
+              "title": "使用规范与改进",
+              "goal": "形成适合本地课堂的使用约定与反馈机制。",
+              "project": "起草一页班级 AI 使用约定，并列出需要学校确认的事项。",
+              "minutes": 120,
+              "resources": [
+                {
+                  "kind": "课程 / 指南",
+                  "title": "UNESCO：生成式 AI 教育与研究指南",
+                  "url": "https://unesdoc.unesco.org/ark:/48223/pf0000386693"
+                },
+                {
+                  "kind": "配套技能",
+                  "title": "使用本库配套技能",
+                  "url": "index.html#skill-ai-hallucination-fact-check-protocol"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

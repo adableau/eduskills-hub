@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="EduSkills Hub 是一个社区共建的教育智能体技能库，提供适用于教学、学习、学习评价和教育研究的可复用技能。">
+  <meta name="theme-color" content="#332568">
+  <title>学习星球｜EduSkills Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css?v=20261211-planets">
+<link rel="stylesheet" href="assets/css/planets.css?v=20261211-planets">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html#home" aria-label="EduSkills Hub 首页"><span class="brand-mark">E</span><span>EduSkills<span class="brand-light"> Hub</span></span></a>
+  <nav class="main-nav" id="mainNav" aria-label="主导航"><a href="index.html#all-skills">技能库</a><a href="interactive.html">互动教学</a><a href="planets.html" aria-current="page">学习星球</a><a href="collections.html">技能组合</a><a href="guide.html">使用指南</a><a href="about.html">关于我们</a></nav>
+  <div class="top-actions"><button class="icon-btn" id="themeToggle" aria-label="切换主题" title="切换主题">◐</button><a class="btn btn-small btn-primary" href="contribute.html">提交技能 <span>↗</span></a><button class="menu-toggle" id="menuToggle" aria-label="切换导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button></div>
+</header>
+<main class="learning-universe"><section class="space-intro"><p class="space-eyebrow">LEARNING PORTALS · 教育知识宇宙</p><h1>每一颗星球，<br>都是一个<span>学习入口。</span></h1><p>从认识一个概念，到完成自己的实践。沿着知识地图，让好奇成为可以行动的学习路径。</p><a class="space-button primary" href="#skills-making">从这里开始：Skills 制作视频学习路径 →</a><p id="planetStats" class="space-stats">正在加载学习星球…</p></section><section class="space-workspace"><div class="space-toolbar"><label for="planetSearch">搜索领域或知识点<input id="planetSearch" type="search" placeholder="试试：量规、检索、学习目标"></label><button class="space-button" id="viewPlanets">切换列表视图</button></div><div id="planetSearchResults" class="planet-search-results" hidden></div><nav id="planetBreadcrumb" class="planet-breadcrumb" aria-label="学习路径面包屑"></nav><div class="map-heading"><h2 id="planetTitle" tabindex="-1">选择你的学习入口</h2><p id="planetDescription">正在准备知识地图…</p></div><div class="space-layout"><div id="planetMap" class="planet-map" aria-label="学习星图"></div><aside class="planet-aside"><section id="planetPreview" class="planet-preview" aria-label="星球介绍"></section><section class="planet-progress"><h3>我的学习足迹</h3><p id="learningProgress" role="status">尚未开始</p><progress id="learningBar" max="48" value="0" aria-label="学习完成进度"></progress><p id="storageNote" class="space-note">进度保存在当前浏览器。</p></section></aside></div><div id="pathContent"></div><p class="space-footnote">路线为本站编辑的建议学习顺序，时间为阅读与练习估算，不包含完整外部课程的全部学习投入。完成节点不等于获得专业资质。</p><noscript><p>请启用 JavaScript 浏览交互星图，也可直接读取 <a href="data/learning-planets.json">学习路径数据</a>，或前往 <a href="agent.html">智能体入口</a>获取辅助。</p></noscript></section></main><footer class="footer"><a class="brand" href="index.html#home" aria-label="EduSkills Hub 首页"><span class="brand-mark">E</span><span>EduSkills<span class="brand-light"> Hub</span></span></a><p>教育智能体技能库</p><div class="footer-links"><a href="agent.html">智能体入口</a><a href="index.html#explore">探索技能</a><a href="interactive.html">互动教学</a><a href="about.html">关于我们</a><a href="contribute.html">参与贡献</a><a href="https://github.com/adableau/eduskills-hub" target="_blank" rel="noreferrer">GitHub ↗</a></div><small>© <span id="year"></span> EduSkills Hub</small></footer>
+<script src="assets/js/common.js?v=20261211-downloads"></script>
+<script src="assets/js/planets.js?v=20261211-planets"></script></body></html>

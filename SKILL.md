@@ -14,6 +14,7 @@ description: 使用 EduSkills Hub 的教育技能与互动教学资源，按用�
 - 本地／下载包索引：[references/resource-index.json](references/resource-index.json)
 - 在线索引：https://adableau.github.io/eduskills-hub/references/resource-index.json
 - 资源使用规则：[references/resource-guide.md](references/resource-guide.md)
+- 按领域学习时可读取 [data/learning-planets.json](data/learning-planets.json)，其中包含从基础到实践的建议路线、知识目标和练习。网页入口为 https://adableau.github.io/eduskills-hub/planets.html 。时长为编辑估算，完成节点不代表能力认证。
 
 下载包中包含索引、`data/skills.json` 中的技能记录与本站原创指令、模板。第三方技能包与互动应用按需从索引中的地址取得，不随入口包分发。离线时可使用包内资料，但无法据此声称已获取外部资源。索引的 generated_at 表示打包时间，外部资源可能更新。
 

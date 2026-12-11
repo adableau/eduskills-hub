@@ -54,3 +54,9 @@ Run `python scripts/verify_skillhub.py` to fetch each pinned official ZIP, verif
 ## Maintaining the entry skill
 
 After updating the skill catalogue or interactive detail pages, run `python scripts/build_entry_skill.py` to regenerate `references/resource-index.json` and `downloads/skills/eduskills-hub.zip`. The bundle contains only the explicit file allowlist; application videos and third-party packages are excluded.
+
+## 学习星球与视频路径
+
+`planets.html` 提供领域 → 阶段 → 知识点三层学习入口，支持悬停预览、搜索、列表视图和本地完成标记。数据位于 `data/learning-planets.json`。时长是练习估算，不是视频长度。
+
+`planets.html#skills-making` 是 Skills 制作视频路径：3 个 B 站原视频链接、6 个教育实践节点和可复制的辅学提示词。视频按公开视频简介及作者资料核对，未逐集观看；保留作者与来源，不托管视频。更新数据后运行 `python scripts/build_entry_skill.py`，同步入口技能包。
