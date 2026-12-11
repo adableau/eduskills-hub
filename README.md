@@ -2,6 +2,21 @@
 
 An open, static-first portal for discovering and sharing reusable AI skills for education.
 
+
+## 把这个仓库交给智能体
+
+这里既是教育资源网站，也是一个可供智能体读取的技能入口。
+
+- 先读 [SKILL.md](SKILL.md)，再按任务读取 [资源索引](references/resource-index.json)。
+- [下载完整入口 Skill 包](https://adableau.github.io/eduskills-hub/downloads/skills/eduskills-hub.zip)，包含使用说明、索引、本站原创技能正文和两份制作模板。
+- [在网站复制入口提示词](https://adableau.github.io/eduskills-hub/agent.html)，或读取 [纯文本提示词](references/start-prompt.txt)。
+
+你可以直接对智能体说：
+
+> 请读取 https://github.com/adableau/eduskills-hub 的 SKILL.md，根据资源索引，为我制作一节初中物理互动课。先了解我的目标，再选择资源并交付可运行的内容与使用说明。如果无法访问链接，请告诉我需要上传哪些文件。
+
+第三方技能和应用按需获取并遵循各自许可；入口包不包含所有第三方项目。读取链接不等于自动安装技能，制作网页需要智能体具备文件与代码工具。
+
 ## Stack
 - HTML, CSS and vanilla JavaScript (no build step required)
 - JSON catalogue (`data/skills.json`)
@@ -35,3 +50,7 @@ Run `python scripts/verify_skillhub.py` to fetch each pinned official ZIP, verif
 ## Interactive teaching
 
 `interactive.html` lists four curated teaching resources. Each `interactive-*.html` detail has an editable Chinese teaching prompt, copy controls and original-source attribution. Livebook includes a user-provided demonstration cropped to the teaching content (chat/browser UI removed), with no audio; other sites are embedded only on demand where supported. Designed to Scale blocks embedding and therefore opens in a new tab. Third-party application code and textbooks are not mirrored.
+
+## Maintaining the entry skill
+
+After updating the skill catalogue or interactive detail pages, run `python scripts/build_entry_skill.py` to regenerate `references/resource-index.json` and `downloads/skills/eduskills-hub.zip`. The bundle contains only the explicit file allowlist; application videos and third-party packages are excluded.

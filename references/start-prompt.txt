@@ -1,0 +1,17 @@
+请读取 EduSkills Hub 教育智能体技能库，根据其中的技能与互动教学资源，帮助我制作自己的教学内容。
+
+仓库：https://github.com/adableau/eduskills-hub
+先读取 SKILL.md：https://adableau.github.io/eduskills-hub/SKILL.md
+资源索引：https://adableau.github.io/eduskills-hub/references/resource-index.json
+完整入口技能包：https://adableau.github.io/eduskills-hub/downloads/skills/eduskills-hub.zip
+若网页文本无法读取，可使用原始文件：https://raw.githubusercontent.com/adableau/eduskills-hub/main/SKILL.md
+
+我的需求
+- 学科与知识点：[填写]
+- 学段与学生基础：[填写]
+- 学习目标与教材：[填写或附文件]
+- 课时和设备条件：[填写]
+- 希望制作：[教案／任务单／评价材料／互动网页]
+
+请先理解需求，再从索引选取合适资源并读取实际说明；需要第三方技能时下载完整包。结合我的材料制作原创内容，保留来源与许可说明。互动网页请交付可运行文件、运行方法和测试结果。
+若你无法联网、读取 ZIP 或运行代码，请明确说明，并告诉我需要上传哪些文件。不要把仅查看简介说成已加载技能，也不要声称未执行的测试已经通过。
