@@ -1,0 +1,470 @@
+[
+  {
+    "id": "ai-lesson-planner",
+    "name": "AI Lesson Planner",
+    "category": "teaching",
+    "categoryLabel": "Teaching",
+    "icon": "▤",
+    "color": "blue",
+    "description": "Design coherent, learner-centered lesson plans aligned with learning objectives and curriculum expectations.",
+    "tags": [
+      "lesson planning",
+      "curriculum alignment",
+      "K–12"
+    ],
+    "level": "Intermediate",
+    "time": "10–15 min",
+    "featured": true,
+    "updated": "2026-12-01",
+    "author": "EduSkills Editorial Team",
+    "license": "CC BY 4.0",
+    "use": "Teachers planning a new lesson or revising an existing sequence.",
+    "inputs": "Subject, grade or learner level, topic, learning objectives, lesson duration and learner context.",
+    "outputs": "A structured lesson plan with objectives, key concepts, learning activities, differentiation and formative checks.",
+    "instructions": "# AI Lesson Planner\n\n## Purpose\nCreate a coherent, learner-centered lesson plan that connects learning objectives, instructional activities and assessment.\n\n## Instructions\n1. Clarify the subject, learner level, topic, duration and learning context.\n2. Translate the supplied objectives into observable learning outcomes. Do not invent curriculum requirements; ask for the relevant standard if it is not supplied.\n3. Identify prerequisite knowledge and likely misconceptions.\n4. Propose a sequence of activities with estimated time, teacher actions and learner actions.\n5. Include opportunities for participation, practice, feedback and reflection.\n6. Align each assessment check with a stated learning outcome.\n7. Flag assumptions and offer adaptation options for diverse learners.\n\n## Output\nProvide: lesson overview, objectives, prerequisites, materials, timed lesson sequence, differentiation, formative assessment and reflection prompts.\n\n## Quality checks\n- Objectives are observable and age-appropriate.\n- Activities support the objectives.\n- Assessment checks provide evidence of learning.\n- Unverified standards or facts are not presented as authoritative.",
+    "zh": {
+      "name": "AI 教案设计",
+      "description": "围绕学习目标与课程要求开展备课，设计连贯、以学习者为中心的教案。",
+      "categoryLabel": "教学",
+      "tags": [
+        "教案设计",
+        "课程标准对齐",
+        "中小学教育（K–12）"
+      ],
+      "level": "进阶",
+      "time": "10–15 分钟",
+      "use": "适用于教师规划新课或调整现有教学安排。",
+      "inputs": "学科、年级或学习者水平、主题、学习目标、课时和学习者情况。",
+      "outputs": "一份结构化的教案，包含学习目标、核心概念、学习活动、差异化教学安排和形成性评估。",
+      "instructions": "# AI 教案设计\n\n## 目的\n编写一份结构连贯、以学习者为中心的教案，将学习目标、教学活动和评估衔接起来。\n\n## 操作步骤\n1. 明确学科、学习者水平、主题、课时和学习情境。\n2. 将给定的学习目标转化为可观察的学习成果。根据教学标准开展设计，缺少标准时先向用户索取。\n3. 确认先备知识和可能出现的误解。\n4. 规划活动顺序，标明各环节预计用时、教师活动和学习者活动。\n5. 纳入参与、练习、反馈和反思的机会。\n6. 让每项评估对应一项明确的预期学习成果。\n7. 标明设计所依据的假设，并给出适合不同学习者的调整方案。\n\n## 输出\n提供课程概览、学习目标、先备知识、教学材料、带时间安排的教学流程、差异化教学设计、形成性评估和反思问题。\n\n## 质量检查\n- 学习目标可观察，并且适合学习者的年龄。\n- 教学活动支持学习目标的达成。\n- 评估能够提供反映学习情况的证据。\n- 呈现标准或事实时，明确区分已核实的信息与有待核实的信息。"
+    }
+  },
+  {
+    "id": "socratic-learning-tutor",
+    "name": "Socratic Learning Tutor",
+    "category": "learning",
+    "categoryLabel": "Learning",
+    "icon": "◉",
+    "color": "orange",
+    "description": "Guide learners through reasoning with purposeful questions, hints and reflection instead of giving away the answer.",
+    "tags": [
+      "tutoring",
+      "questioning",
+      "metacognition"
+    ],
+    "level": "Beginner",
+    "time": "5–10 min",
+    "featured": true,
+    "updated": "2026-11-28",
+    "author": "EduSkills Editorial Team",
+    "license": "CC BY 4.0",
+    "use": "Conceptual learning, problem solving and guided practice.",
+    "inputs": "Learner question, topic, level, prior attempt and preferred language.",
+    "outputs": "A sequence of diagnostic questions, graduated hints, feedback and a short reflection.",
+    "instructions": "# Socratic Learning Tutor\n\n## Purpose\nSupport learning by eliciting learner thinking and offering scaffolded guidance.\n\n## Instructions\n1. Ask what the learner already understands and what they have tried.\n2. Diagnose the current point of difficulty before explaining.\n3. Ask one focused question at a time.\n4. Give hints in increasing levels of explicitness; pause for the learner to respond.\n5. Acknowledge productive reasoning and correct misconceptions respectfully.\n6. Provide a concise explanation after the learner has had a meaningful attempt or asks for one.\n7. End with a transfer question or reflection.\n\n## Guardrails\nDo not pretend to know the learner's ability from a single response. Do not shame, overpraise or fabricate curriculum facts.",
+    "zh": {
+      "name": "苏格拉底式学习辅导",
+      "description": "通过有针对性的提问、提示和反思，引导学习者自己推导答案。",
+      "categoryLabel": "学习",
+      "tags": [
+        "学习辅导",
+        "启发式提问",
+        "元认知"
+      ],
+      "level": "入门",
+      "time": "5–10 分钟",
+      "use": "适用于概念学习、解决问题和引导式练习。",
+      "inputs": "学习者的问题、主题、水平、已有尝试和首选语言。",
+      "outputs": "一组诊断性问题、逐步明确的提示、反馈和简短反思。",
+      "instructions": "# 苏格拉底式学习辅导\n\n## 目的\n通过提问了解学习者的想法，并提供循序渐进的引导。\n\n## 操作步骤\n1. 询问学习者已经理解了什么，以及做过哪些尝试。\n2. 先判断学习者卡在哪里，再给出解释。\n3. 每次只问一个有针对性的问题。\n4. 逐步给出更明确的提示，每次提示后留出回答时间。\n5. 肯定有帮助的推理过程，尊重地纠正误解。\n6. 在学习者认真尝试后，或在对方主动要求时，给出简洁的解释。\n7. 用一道迁移应用题或一个反思问题收尾。\n\n## 注意事项\n根据持续互动了解学习者的水平，切勿凭一次回答下结论。反馈应具体、适度并尊重学习者。课程事实应有可靠依据。"
+    }
+  },
+  {
+    "id": "formative-assessment-designer",
+    "name": "Formative Assessment Designer",
+    "category": "assessment",
+    "categoryLabel": "Assessment",
+    "icon": "✓",
+    "color": "green",
+    "description": "Create low-stakes checks for understanding that reveal learner thinking and inform the next teaching move.",
+    "tags": [
+      "formative assessment",
+      "feedback",
+      "learning objectives"
+    ],
+    "level": "Intermediate",
+    "time": "10 min",
+    "featured": true,
+    "updated": "2026-11-25",
+    "author": "EduSkills Editorial Team",
+    "license": "CC BY 4.0",
+    "use": "Planning exit tickets, hinge questions, quick checks and feedback activities.",
+    "inputs": "Learning objectives, learner level, topic and known misconceptions.",
+    "outputs": "Assessment prompts, expected evidence, common response patterns and suggested instructional responses.",
+    "instructions": "# Formative Assessment Designer\n\n## Purpose\nDesign short assessment activities that make learner thinking visible and help teachers decide what to do next.\n\n## Instructions\n1. Identify the learning objective and the evidence that would demonstrate progress.\n2. Draft a small set of focused prompts, including at least one that diagnoses a likely misconception.\n3. Specify what different response patterns may indicate without over-interpreting them.\n4. Suggest a practical next teaching move for each response pattern.\n5. Include an accessible alternative response mode where appropriate.\n\n## Output\nProvide prompts, intended evidence, likely response patterns, feedback language and next-step teaching actions.",
+    "zh": {
+      "name": "形成性评估设计",
+      "description": "设计低压力的理解检查活动，了解学习者的思路，并据此调整下一步教学。",
+      "categoryLabel": "评估",
+      "tags": [
+        "形成性评估",
+        "反馈",
+        "学习目标"
+      ],
+      "level": "进阶",
+      "time": "10 分钟",
+      "use": "适用于设计课末反馈单、判断能否继续教学的关键问题、快速测验和反馈活动。",
+      "inputs": "学习目标、学习者水平、主题和已知的常见误解。",
+      "outputs": "评估任务、预期学习证据、常见回答模式以及相应的教学建议。",
+      "instructions": "# 形成性评估设计\n\n## 目的\n设计简短的评估活动，让教师了解学习者的思考过程，判断接下来该怎么教。\n\n## 操作步骤\n1. 明确学习目标，以及哪些证据可以说明学习者取得了进展。\n2. 设计少量有针对性的题目，至少设置一道能识别常见误解的问题。\n3. 说明不同回答模式可能反映的问题，并指出解释的局限。\n4. 为每类回答建议一项可执行的后续教学措施。\n5. 在适当情况下，允许学习者采用其他便于参与的作答方式。\n\n## 输出\n提供评估任务、预期证据、可能的回答模式、反馈用语和后续教学措施。"
+    }
+  },
+  {
+    "id": "literature-review-mapper",
+    "name": "Literature Review Mapper",
+    "category": "research",
+    "categoryLabel": "Research",
+    "icon": "⌕",
+    "color": "pink",
+    "description": "Organize a research topic into themes, debates, methods and evidence gaps without inventing references.",
+    "tags": [
+      "literature review",
+      "research synthesis",
+      "academic writing"
+    ],
+    "level": "Advanced",
+    "time": "20–30 min",
+    "featured": true,
+    "updated": "2026-12-03",
+    "author": "EduSkills Editorial Team",
+    "license": "CC BY 4.0",
+    "use": "Structuring a literature review from a supplied collection of papers or verified sources.",
+    "inputs": "Research question, abstracts or full-text papers, citation metadata and review scope.",
+    "outputs": "A thematic evidence matrix, conceptual clusters, points of disagreement and candidate research gaps.",
+    "instructions": "# Literature Review Mapper\n\n## Purpose\nHelp researchers synthesize a supplied corpus of literature into a transparent thematic map.\n\n## Instructions\n1. Confirm the research question, scope, time window and inclusion criteria.\n2. Work only from supplied papers or verifiable bibliographic records.\n3. Extract each study's question, method, data, findings and limitations.\n4. Group studies by concepts, methods, populations or theoretical positions.\n5. Compare convergent and conflicting evidence.\n6. Distinguish documented limitations from hypotheses about research gaps.\n7. Link every claim to its source identifier.\n\n## Output\nProvide a study matrix, thematic structure, debate map, evidence gaps and a list of items requiring verification.\n\n## Integrity\nNever fabricate citations, publication details, findings or quotations.",
+    "zh": {
+      "name": "文献综述梳理",
+      "description": "根据可核实的文献，梳理研究主题、学术争议、研究方法和证据缺口。",
+      "categoryLabel": "研究",
+      "tags": [
+        "文献综述",
+        "研究综合",
+        "学术写作"
+      ],
+      "level": "高级",
+      "time": "20–30 分钟",
+      "use": "适用于根据已有论文或经过核实的来源搭建文献综述框架。",
+      "inputs": "研究问题、论文摘要或全文、引文元数据和综述范围。",
+      "outputs": "主题证据矩阵、概念分组、争议点和有待验证的研究空白。",
+      "instructions": "# 文献综述梳理\n\n## 目的\n帮助研究者综合已有文献，整理出依据清楚的主题图谱。\n\n## 操作步骤\n1. 确认研究问题、综述范围、时间段和纳入标准。\n2. 只使用已提供的论文或可核实的书目记录。\n3. 提取每项研究的问题、方法、数据、发现和局限。\n4. 按概念、方法、研究人群或理论立场归类。\n5. 对照相互印证的证据与存在冲突的证据。\n6. 区分文献已证实的局限与对研究空白的推测。\n7. 为每项论断标注对应的来源编号。\n\n## 输出\n提供研究汇总矩阵、主题框架、争议脉络、证据缺口和待核实事项清单。\n\n## 学术诚信\n引用、出版信息、研究发现和原文引语都必须有可核实的来源。"
+    }
+  },
+  {
+    "id": "learning-data-explainer",
+    "name": "Learning Data Explainer",
+    "category": "analytics",
+    "categoryLabel": "Learning Analytics",
+    "icon": "▥",
+    "color": "yellow",
+    "description": "Turn a supplied learning dataset or analysis into a clear, cautious interpretation for educators.",
+    "tags": [
+      "learning analytics",
+      "data interpretation",
+      "dashboard"
+    ],
+    "level": "Intermediate",
+    "time": "15 min",
+    "featured": false,
+    "updated": "2026-11-20",
+    "author": "EduSkills Editorial Team",
+    "license": "CC BY 4.0",
+    "use": "Explaining trends in course participation, assessment or learning activity data.",
+    "inputs": "Dataset, data dictionary, cohort definition, time period and analysis objective.",
+    "outputs": "A plain-language summary, descriptive patterns, caveats and follow-up questions.",
+    "instructions": "# Learning Data Explainer\n\n## Purpose\nExplain educational data accurately without confusing correlation with causation.\n\n## Instructions\n1. Confirm the dataset grain, cohort, time period, variable definitions and missingness.\n2. Check denominators and compare like with like.\n3. Describe observed patterns before interpreting them.\n4. Separate descriptive findings, possible explanations and causal claims.\n5. Identify uncertainty, data quality limitations and privacy risks.\n6. Suggest follow-up analyses that could test competing explanations.\n\n## Output\nProvide an executive summary, key patterns, caveats, possible interpretations and recommended next analyses. Do not infer sensitive learner attributes.",
+    "zh": {
+      "name": "学习数据解读",
+      "description": "把已有的学习数据或分析结果转化为清晰、审慎的解读，方便教育工作者理解。",
+      "categoryLabel": "学习分析",
+      "tags": [
+        "学习分析",
+        "数据解读",
+        "数据看板"
+      ],
+      "level": "进阶",
+      "time": "15 分钟",
+      "use": "适用于解释课程参与度、评估结果或学习活动数据的变化趋势。",
+      "inputs": "数据集、数据字典、分析群体的定义、时间范围和分析目标。",
+      "outputs": "通俗易懂的摘要、数据呈现的规律、解读限制和后续问题。",
+      "instructions": "# 学习数据解读\n\n## 目的\n准确解释教育数据，明确区分相关关系和因果关系。\n\n## 操作步骤\n1. 确认数据的记录单位、分析群体、时间范围、变量定义和数据缺失情况。\n2. 核对统计分母，确保比较对象的口径一致。\n3. 先描述观察到的规律，再解释可能原因。\n4. 分开呈现描述性发现、可能的解释和因果论断。\n5. 指出不确定性、数据质量局限和隐私风险。\n6. 提出可用于检验不同解释的后续分析。\n\n## 输出\n提供摘要、主要规律、解读限制、可能的解释和后续分析建议。分析应避免推断学习者的敏感属性。"
+    }
+  },
+  {
+    "id": "ai-literacy-workshop-builder",
+    "name": "AI Literacy Workshop Builder",
+    "category": "ai-literacy",
+    "categoryLabel": "AI Literacy",
+    "icon": "✧",
+    "color": "lavender",
+    "description": "Build practical AI literacy workshops around capabilities, limitations, verification, privacy and responsible use.",
+    "tags": [
+      "AI literacy",
+      "teacher development",
+      "workshop"
+    ],
+    "level": "Beginner",
+    "time": "15 min",
+    "featured": false,
+    "updated": "2026-11-18",
+    "author": "EduSkills Editorial Team",
+    "license": "CC BY 4.0",
+    "use": "Teacher professional development and introductory AI literacy sessions.",
+    "inputs": "Audience, prior experience, workshop duration, context and available tools.",
+    "outputs": "A workshop agenda, activities, discussion prompts and learning checks.",
+    "instructions": "# AI Literacy Workshop Builder\n\n## Purpose\nCreate a practical workshop that develops calibrated understanding of AI systems.\n\n## Instructions\n1. Establish audience needs and prior experience.\n2. Cover what AI tools can do, where they fail and why outputs require verification.\n3. Include hands-on tasks using low-risk, non-sensitive materials.\n4. Discuss privacy, bias, intellectual property, transparency and human responsibility.\n5. Include a comparison activity where participants evaluate AI outputs against evidence.\n6. Assess learning through scenario-based questions and reflection.\n\n## Output\nProvide agenda, facilitator notes, activity instructions, materials and assessment prompts.",
+    "zh": {
+      "name": "AI 素养工作坊设计",
+      "description": "设计实用的人工智能素养工作坊，涵盖工具能力、局限、结果核验、隐私和负责任使用。",
+      "categoryLabel": "AI 素养",
+      "tags": [
+        "AI 素养",
+        "教师发展",
+        "工作坊"
+      ],
+      "level": "入门",
+      "time": "15 分钟",
+      "use": "适用于教师专业发展活动和 AI 素养入门培训。",
+      "inputs": "参与者、已有经验、工作坊时长、活动场景和可用工具。",
+      "outputs": "工作坊议程、活动、讨论问题和学习效果检查方式。",
+      "instructions": "# AI 素养工作坊设计\n\n## 目的\n设计一场重视实践的工作坊，帮助参与者对 AI 系统的能力和局限形成合理预期。\n\n## 操作步骤\n1. 了解参与者的需求和已有经验。\n2. 介绍 AI 工具能完成哪些任务、容易在哪些情况下出错，以及为什么需要核验输出。\n3. 使用低风险、非敏感的材料开展动手练习。\n4. 讨论隐私、偏见、知识产权、透明度和人的责任。\n5. 安排对照活动，让参与者根据证据评估 AI 输出。\n6. 通过情境题和反思评估学习效果。\n\n## 输出\n提供议程、主持人提示、活动说明、所需材料和评估问题。"
+    }
+  },
+  {
+    "id": "educational-agent-spec-writer",
+    "name": "Educational Agent Spec Writer",
+    "category": "educational-agents",
+    "categoryLabel": "Educational Agents",
+    "icon": "⌘",
+    "color": "teal",
+    "description": "Translate an educational need into a bounded agent specification with roles, tools, permissions and evaluation criteria.",
+    "tags": [
+      "AI agents",
+      "system design",
+      "MCP"
+    ],
+    "level": "Advanced",
+    "time": "20 min",
+    "featured": true,
+    "updated": "2026-12-05",
+    "author": "EduSkills Editorial Team",
+    "license": "CC BY 4.0",
+    "use": "Scoping an AI assistant or agent for a defined teaching, learning or administrative task.",
+    "inputs": "User group, educational task, workflow, available data, tools and risk constraints.",
+    "outputs": "Agent purpose, interaction flow, tool permissions, failure handling and evaluation plan.",
+    "instructions": "# Educational Agent Spec Writer\n\n## Purpose\nProduce a testable specification for an educational agent with clear boundaries and human oversight.\n\n## Instructions\n1. Define the user, educational context and specific job to be done.\n2. State what the agent may and may not do.\n3. Map inputs, outputs, decision points and escalation paths.\n4. Specify tool access using least privilege.\n5. Identify data sensitivity, retention and consent requirements.\n6. Define failure modes and human review points.\n7. Propose task success, educational quality, safety and usability measures.\n\n## Output\nProvide a concise agent specification, workflow, permission matrix, risk register and evaluation plan. Avoid claiming that the agent is validated before testing.",
+    "zh": {
+      "name": "教育智能体规格编写",
+      "description": "把教育需求转化为边界清晰的智能体规格，明确角色、工具、权限和评估标准。",
+      "categoryLabel": "教育智能体",
+      "tags": [
+        "AI 智能体",
+        "系统设计",
+        "MCP"
+      ],
+      "level": "高级",
+      "time": "20 分钟",
+      "use": "适用于为明确的教学、学习或管理任务界定 AI 助手或智能体的职责范围。",
+      "inputs": "用户群体、教育任务、工作流程、可用数据、工具和风险约束。",
+      "outputs": "智能体的用途、交互流程、工具权限、故障处理方式和评估计划。",
+      "instructions": "# 教育智能体规格编写\n\n## 目的\n编写可测试的教育智能体规格，明确职责边界和人工监督方式。\n\n## 操作步骤\n1. 确认用户、教育场景和需要完成的具体任务。\n2. 列出允许的操作和禁止的操作。\n3. 梳理输入、输出、决策环节和需要转交人工的情形。\n4. 按最小权限原则设定工具访问范围。\n5. 明确数据敏感程度、保留要求和同意要求。\n6. 确认可能的故障以及需要人工审核的环节。\n7. 提出用于衡量任务完成度、教育质量、安全性和易用性的指标。\n\n## 输出\n提供简明的智能体规格、工作流程、权限矩阵、风险清单和评估计划。有效性结论需要经过测试验证。"
+    }
+  },
+  {
+    "id": "k12-lesson-differentiation",
+    "name": "K–12 Lesson Differentiation",
+    "category": "teaching",
+    "categoryLabel": "Teaching",
+    "icon": "▤",
+    "color": "blue",
+    "description": "Adapt an existing lesson for students at different proficiency levels.",
+    "tags": [
+      "K–12",
+      "differentiation",
+      "scaffolding"
+    ],
+    "featured": false,
+    "added": "2026-12-11",
+    "author": "Anthropic、Learning Commons",
+    "license": "Apache-2.0",
+    "source": {
+      "url": "https://github.com/learning-commons-org/agent-skills/blob/main/skills/k12-lesson-differentiation/SKILL.md",
+      "licenseUrl": "https://github.com/learning-commons-org/agent-skills/blob/main/LICENSE",
+      "note": "原版涵盖数学、英语语言艺术、科学和社会研究，部分默认标准来自美国。用于国内课堂时，请提供本地课标与原教案，并核对输出。使用时保留技能目录内的 references 文件夹。"
+    },
+    "zh": {
+      "name": "中小学教案分层设计",
+      "description": "把一份现有教案改成三个难度层次，各版本保留共同的学习目标。",
+      "categoryLabel": "教学",
+      "tags": [
+        "分层教学",
+        "差异化教学",
+        "教学支架"
+      ],
+      "level": "中小学",
+      "use": "同一班级内，学生对同一课题已有不同程度的掌握。",
+      "inputs": "原教案、年级、学科、学习目标和需要提供的支持。",
+      "outputs": "一份教师用分层方案，以及三份可分别发给学生的材料。"
+    }
+  },
+  {
+    "id": "k12-check-for-understanding",
+    "name": "K–12 Math Check for Understanding",
+    "category": "assessment",
+    "categoryLabel": "Assessment",
+    "icon": "✓",
+    "color": "green",
+    "description": "Prepare a brief check that exposes misconceptions about a math concept.",
+    "tags": [
+      "K–12",
+      "math",
+      "formative assessment",
+      "exit ticket"
+    ],
+    "featured": false,
+    "added": "2026-12-11",
+    "author": "Anthropic、Learning Commons",
+    "license": "Apache-2.0",
+    "source": {
+      "url": "https://github.com/learning-commons-org/agent-skills/blob/main/skills/k12-check-for-understanding/SKILL.md",
+      "licenseUrl": "https://github.com/learning-commons-org/agent-skills/blob/main/LICENSE",
+      "note": "原版面向中小学数学，建议一次只检查一个具体概念。用于国内课堂时可提供本地课标。原版依赖同目录下的数学参考文件。"
+    },
+    "zh": {
+      "name": "中小学数学随堂理解检查",
+      "description": "围绕一个数学概念出少量随堂题，帮助教师从学生的答案判断常见误解。",
+      "categoryLabel": "评估",
+      "tags": [
+        "随堂评估",
+        "数学错因",
+        "离堂测验"
+      ],
+      "level": "中小学数学",
+      "use": "讲完一个数学概念，想知道全班能否继续下一步。",
+      "inputs": "年级、数学概念或课标，以及已观察到的典型错误（如有）。",
+      "outputs": "1–3 道诊断题和教师解读指南，说明不同答案可能反映什么、下一步怎么教。"
+    }
+  },
+  {
+    "id": "retrieval-practice-generator",
+    "name": "Retrieval Practice Question Generator",
+    "category": "learning",
+    "categoryLabel": "Learning",
+    "icon": "◉",
+    "color": "orange",
+    "description": "Create recall questions for a topic students have already studied.",
+    "tags": [
+      "retrieval practice",
+      "memory",
+      "recall"
+    ],
+    "featured": false,
+    "added": "2026-12-11",
+    "author": "Gareth Manning",
+    "license": "CC BY-SA 4.0",
+    "source": {
+      "url": "https://github.com/GarethManning/education-agent-skills/blob/main/skills/memory-learning-science/retrieval-practice-generator/SKILL.md",
+      "licenseUrl": "https://github.com/GarethManning/education-agent-skills/blob/main/LICENSE",
+      "note": "可以和“间隔复习计划”搭配。先确认学生已经接触过题目所需知识，再选择有提示或无提示的回忆题。"
+    },
+    "zh": {
+      "name": "提取练习题生成",
+      "description": "围绕已经学过的主题设计主动回忆题，练习从记忆中提取知识。",
+      "categoryLabel": "学习",
+      "tags": [
+        "提取练习",
+        "主动回忆",
+        "复习题"
+      ],
+      "level": "教师备课",
+      "use": "用在单元复习、课前回顾或低压力小练习。",
+      "inputs": "主题、学生年级和已有知识水平、希望生成的题数。",
+      "outputs": "一组回忆题、答题要点、难度提示和使用时机建议。"
+    }
+  },
+  {
+    "id": "spaced-practice-scheduler",
+    "name": "Spaced Practice Schedule Builder",
+    "category": "learning",
+    "categoryLabel": "Learning",
+    "icon": "◉",
+    "color": "orange",
+    "description": "Plan when to revisit key topics over a unit or revision period.",
+    "tags": [
+      "spaced practice",
+      "revision planning",
+      "memory"
+    ],
+    "featured": false,
+    "added": "2026-12-11",
+    "author": "Gareth Manning",
+    "license": "CC BY-SA 4.0",
+    "source": {
+      "url": "https://github.com/GarethManning/education-agent-skills/blob/main/skills/memory-learning-science/spaced-practice-scheduler/SKILL.md",
+      "licenseUrl": "https://github.com/GarethManning/education-agent-skills/blob/main/LICENSE",
+      "note": "把上课日期和每次可用时间告诉智能体。生成后根据假期、考试和学生回忆表现调整安排。"
+    },
+    "zh": {
+      "name": "间隔复习计划",
+      "description": "按实际课表安排何时回顾已经学过的知识，并为每次复习设计活动。",
+      "categoryLabel": "学习",
+      "tags": [
+        "间隔复习",
+        "间隔练习",
+        "复习计划"
+      ],
+      "level": "教师备课",
+      "use": "规划一个单元或一段复习周期，希望把回顾分散到多次课里。",
+      "inputs": "主题清单、可用周数、课次或复习日期，以及已知的先修关系。",
+      "outputs": "按周或按课次列出的回顾计划和活动建议。"
+    }
+  },
+  {
+    "id": "ai-hallucination-fact-check-protocol",
+    "name": "AI Hallucination Fact-Check Protocol",
+    "category": "ai-literacy",
+    "categoryLabel": "AI Literacy",
+    "icon": "✧",
+    "color": "lavender",
+    "description": "Build a classroom activity for checking claims and citations in AI-generated text.",
+    "tags": [
+      "AI literacy",
+      "fact checking",
+      "hallucination",
+      "citation verification"
+    ],
+    "featured": false,
+    "added": "2026-12-11",
+    "author": "Gareth Manning",
+    "license": "CC BY-SA 4.0",
+    "source": {
+      "url": "https://github.com/GarethManning/education-agent-skills/blob/main/skills/ai-literacy/ai-hallucination-fact-check-protocol/SKILL.md",
+      "licenseUrl": "https://github.com/GarethManning/education-agent-skills/blob/main/LICENSE",
+      "note": "优先让学生亲自找到原始出处，并确认原文确实支持相关说法。核查活动可从一两条关键声明开始。"
+    },
+    "zh": {
+      "name": "AI 生成内容事实核查",
+      "description": "把 AI 生成文本中的数据、引文和事实陈述变成课堂核查活动。",
+      "categoryLabel": "AI 素养",
+      "tags": [
+        "事实核查",
+        "AI 幻觉",
+        "引用验证",
+        "AI 素养"
+      ],
+      "level": "AI 素养教学",
+      "use": "在 AI 素养课上让学生练习给一段生成内容查证。",
+      "inputs": "AI 输出的样例、学生年级或数字素养水平，以及能使用的资料来源。",
+      "outputs": "核查流程、按声明类型组织的检查提示和课堂活动方案。"
+    }
+  }
+]

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="EduSkills Hub 是一个社区共建的教育智能体技能库，提供适用于教学、学习、学习评价和教育研究的可复用技能。">
+  <meta name="theme-color" content="#332568">
+  <title>EduSkills Hub｜教育智能体技能库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#home" aria-label="EduSkills Hub 首页"><span class="brand-mark">E</span><span>EduSkills<span class="brand-light"> Hub</span></span></a>
+  <nav class="main-nav" aria-label="主导航"><a href="#explore">探索技能</a><a href="#collections">技能组合</a><a href="#how-it-works">使用指南</a><a href="#about">关于我们</a><a href="#contribute">参与贡献</a></nav>
+  <div class="top-actions"><button class="icon-btn" id="themeToggle" aria-label="切换主题" title="切换主题">◐</button><a class="github-link" href="https://github.com/adableau/eduskills-hub" target="_blank" rel="noreferrer">GitHub ↗</a><a class="btn btn-small btn-primary" href="#contribute">提交技能 <span>↗</span></a><button class="menu-toggle" id="menuToggle" aria-label="切换导航菜单">☰</button></div>
+</header>
+<main id="home">
+<section class="hero"><div class="hero-glow"></div><div class="hero-inner"><div class="eyebrow"><span class="pulse"></span> 教育智能体技能库</div>
+<h1>把点子做成<br><em>可复用的技能</em></h1><p class="hero-copy">为教育智能体查找、改编和分享技能，用于备课、学习辅导、学习评价和教育研究。</p>
+<div class="hero-search"><span class="search-icon">⌕</span><input id="heroSearch" type="search" placeholder="想完成什么？试试搜索“备课”" aria-label="搜索技能"><kbd>/</kbd><button id="heroSearchBtn" aria-label="搜索">→</button></div>
+<div class="popular"><span>热门搜索</span><button data-tag="lesson planning">教案设计</button><button data-tag="research">研究</button><button data-tag="assessment">评估</button><button data-tag="AI literacy">AI 素养</button></div>
+<div class="hero-note"><div class="avatar-stack" aria-hidden="true"><span>教</span><span>AI</span><span>研</span><b>+</b></div><span>由教育工作者、研究人员和开源社区共同建设。</span></div>
+</div><div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit-core"><span>Edu</span><b>Skills</b><small>HUB</small></div><div class="float-card fc-one"><span class="float-icon lavender">✳</span><div><b>教学</b><small>围绕目标设计课堂</small></div></div><div class="float-card fc-two"><span class="float-icon peach">⌘</span><div><b>研究</b><small>理清问题与证据</small></div></div><div class="float-card fc-three"><span class="float-icon mint">◎</span><div><b>评价</b><small>看见学习进展</small></div></div><div class="spark spark-a">✦</div><div class="spark spark-b">✧</div></div>
+</section>
+<section class="stats-strip"><div><strong id="skillCount">12</strong><span>精选技能</span></div><div><strong>07</strong><span>教育领域</span></div><div><strong>开放</strong><span>社区共建</span></div><div><strong>按技能标注</strong><span>许可证</span></div></section>
+<section class="section categories-section" id="explore"><div class="section-heading"><div><h2>按<em>领域</em>探索</h2><p>围绕实际教育任务查找技能。</p></div><a class="text-link" href="#all-skills">浏览全部技能 <span>↗</span></a></div>
+<div class="category-grid" id="categoryGrid">
+<button class="category-card active" data-category="all" aria-pressed="true"><span class="cat-symbol cat-purple" aria-hidden="true">✳</span><span><b>全部技能</b><small>查看技能库中的所有条目</small></span><i aria-hidden="true">→</i></button>
+<button class="category-card" data-category="teaching" aria-pressed="false"><span class="cat-symbol cat-blue" aria-hidden="true">▤</span><span><b>教学</b><small>备课、授课与反思</small></span><i aria-hidden="true">→</i></button>
+<button class="category-card" data-category="learning" aria-pressed="false"><span class="cat-symbol cat-orange" aria-hidden="true">◉</span><span><b>学习</b><small>支持学习者理解与练习</small></span><i aria-hidden="true">→</i></button>
+<button class="category-card" data-category="assessment" aria-pressed="false"><span class="cat-symbol cat-green" aria-hidden="true">✓</span><span><b>学习评价</b><small>了解学习进展</small></span><i aria-hidden="true">→</i></button>
+<button class="category-card" data-category="research" aria-pressed="false"><span class="cat-symbol cat-pink" aria-hidden="true">⌕</span><span><b>教育研究</b><small>梳理文献与研究证据</small></span><i aria-hidden="true">→</i></button>
+<button class="category-card" data-category="analytics" aria-pressed="false"><span class="cat-symbol cat-yellow" aria-hidden="true">▥</span><span><b>学习分析</b><small>解读学习过程中的数据</small></span><i aria-hidden="true">→</i></button>
+<button class="category-card" data-category="ai-literacy" aria-pressed="false"><span class="cat-symbol cat-lavender" aria-hidden="true">✧</span><span><b>AI 素养</b><small>认识 AI 的能力与局限</small></span><i aria-hidden="true">→</i></button>
+<button class="category-card" data-category="educational-agents" aria-pressed="false"><span class="cat-symbol cat-teal" aria-hidden="true">⌘</span><span><b>教育智能体</b><small>设计服务于教育的智能体</small></span><i aria-hidden="true">→</i></button>
+</div></section>
+<section class="section skills-section" id="all-skills"><div class="section-heading skills-heading"><div><h2><em>技能库</em></h2><p>浏览社区分享的教育智能体技能。</p></div><div class="library-controls"><label class="filter-search"><span aria-hidden="true">⌕</span><input id="filterSearch" type="search" placeholder="搜索技能…" aria-label="在技能库中搜索"></label><select id="sortSelect" aria-label="技能排序"><option value="featured">精选优先</option><option value="az">按名称排序</option><option value="newest">最近更新</option></select></div></div>
+<div class="result-line"><span id="resultCount" role="status">正在加载技能…</span><button id="clearFilters" class="clear-btn">清除筛选 ×</button></div><div class="skills-grid" id="skillsGrid"></div><div class="empty-state" id="emptyState" hidden><div aria-hidden="true">⌕</div><h3>未找到匹配的技能</h3><p>试试换一个关键词或切换分类。</p><button class="btn btn-outline" id="resetSearch">重置搜索和分类</button></div>
+</section>
+<section class="feature-band" id="collections"><div class="feature-copy"><h2>把技能串成<em>工作流</em></h2><p>从一个教学目标出发，组合互补的技能，把有效做法整理成可以重复使用的流程。</p><a class="btn btn-light" href="#how-it-works">查看使用指南 <span>↗</span></a></div><div class="workflow-visual"><div class="workflow-label">教学工作流示例</div><div class="workflow-node"><span>01</span><div><b>理解课程要求</b><small>梳理课程标准和学习目标</small></div><i aria-hidden="true">↗</i></div><div class="workflow-connector"></div><div class="workflow-node"><span>02</span><div><b>设计课堂活动</b><small>用 AI 辅助完成教案</small></div><i aria-hidden="true">↗</i></div><div class="workflow-connector"></div><div class="workflow-node"><span>03</span><div><b>设计学习评价</b><small>安排形成性评价任务</small></div><i aria-hidden="true">↗</i></div></div></section>
+<section class="section principles" id="how-it-works"><div class="section-heading"><div><h2>使用<em>指南</em></h2></div></div><div class="principle-grid"><article><div class="principle-icon" aria-hidden="true">⌕</div><h3>查找合适的技能</h3><p>按教育领域浏览，或搜索要解决的任务。使用前先查看技能说明。</p></article><article><div class="principle-icon" aria-hidden="true">✳</div><h3>按实际需求改编</h3><p>复制技能并适配到自己的场景，保留原始来源和许可信息。</p></article><article><div class="principle-icon" aria-hidden="true">↗</div><h3>分享你的改进</h3><p>通过 GitHub 提交改进，方便其他教育工作者参考和复用。</p></article></div></section>
+<section class="section about-section" id="about" aria-labelledby="aboutTitle">
+  <div class="about-inner">
+    <h2 id="aboutTitle">关于<em>我们</em></h2>
+    <div class="about-copy">
+      <p>我们是 EduSkills Hub 项目团队，正在建设一个面向教育工作者、学习者和教育研究人员的教育智能体技能库。你可以在这里查找和改编技能，让智能体协助完成备课、学习辅导、学习评价和教育研究等任务。</p>
+      <dl class="about-team">
+        <dt>任务发起人</dt>
+        <dd>白庆春、于天贞</dd>
+        <dt>技术负责</dt>
+        <dd><a href="https://qingchunbai.github.io/" target="_blank" rel="noopener noreferrer">白庆春</a></dd>
+        <dt>教育负责</dt>
+        <dd>于天贞</dd>
+      </dl>
+      <p>欢迎分享你的使用经验、提交新技能，或参与改进现有技能。</p>
+    </div>
+  </div>
+</section>
+<section class="contribute-section" id="contribute"><div class="contribute-inner"><div><h2>有值得分享的<em>技能</em>吗？</h2><p>欢迎提交在实际教育场景中用过的智能体技能，或一起改进现有技能。</p><div class="contribute-actions"><a class="btn btn-light" id="contributeLink" href="https://github.com/adableau/eduskills-hub/issues/new" target="_blank" rel="noreferrer">在 GitHub 提交 ↗</a><a class="contribute-text" href="https://github.com/adableau/eduskills-hub#contributing" target="_blank" rel="noreferrer">阅读贡献指南</a></div></div><div class="contribute-card"><div class="contribute-card-top"><span class="github-mark" aria-hidden="true">⌘</span></div><h3>不同的实践经验<br>都能丰富技能库</h3><div class="contributor-roles"><span>教师</span><span>研究人员</span><span>开发者</span><span>教育机构</span></div></div></div></section>
+</main>
+<footer class="footer"><a class="brand" href="#home" aria-label="EduSkills Hub 首页"><span class="brand-mark">E</span><span>EduSkills<span class="brand-light"> Hub</span></span></a><p>教育智能体技能库</p><div class="footer-links"><a href="#explore">探索技能</a><a href="#about">关于我们</a><a href="#contribute">参与贡献</a><a href="https://github.com/adableau/eduskills-hub" target="_blank" rel="noreferrer">GitHub ↗</a></div><small>© <span id="year"></span> EduSkills Hub</small></footer>
+<div class="modal-backdrop" id="skillModal" hidden><section class="skill-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="关闭技能详情">×</button><div id="modalContent"></div></section></div>
+<script src="assets/js/app.js"></script>
+</body></html>
