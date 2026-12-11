@@ -466,5 +466,438 @@
       "inputs": "AI 输出的样例、学生年级或数字素养水平，以及能使用的资料来源。",
       "outputs": "核查流程、按声明类型组织的检查提示和课堂活动方案。"
     }
+  },
+  {
+    "id": "skillhub-teacher-prep-skill",
+    "name": "教师个性化备课助手",
+    "category": "teaching",
+    "categoryLabel": "教学",
+    "icon": "▤",
+    "color": "blue",
+    "description": "结合教材版本、教学目标与班级情况准备教案、练习和课件框架。",
+    "tags": [
+      "备课",
+      "教材版本",
+      "分层教案"
+    ],
+    "level": "中小学",
+    "use": "同一课题需要考虑不同教材版本或不同班级的学习基础。",
+    "inputs": "学科、年级、教材版本、课时目标和去标识化的班级概况。",
+    "outputs": "分层备课方案、课堂练习和课件框架。",
+    "featured": false,
+    "added": "2026-12-11",
+    "author": "全人教育",
+    "source": {
+      "platform": "skillhub",
+      "url": "https://skillhub.cn/skills/org-3plub05j/teacher-prep-skill",
+      "version": "1.0.0",
+      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+    }
+  },
+  {
+    "id": "skillhub-teaching-presentation",
+    "name": "课堂教学PPT生成",
+    "category": "teaching",
+    "categoryLabel": "教学",
+    "icon": "▤",
+    "color": "blue",
+    "description": "把现有教案整理成带课堂活动和互动提示的演示文稿。",
+    "tags": [
+      "课件",
+      "PPT",
+      "教案转课件"
+    ],
+    "level": "课堂教师",
+    "use": "已有教学安排，需要生成可编辑的课堂课件。",
+    "inputs": "教案文本、教案文件或课堂主题。",
+    "outputs": "按教学环节组织的演示文稿（PPTX）。",
+    "featured": false,
+    "added": "2026-12-11",
+    "author": "user_638acef9",
+    "source": {
+      "platform": "skillhub",
+      "url": "https://skillhub.cn/skills/user_638acef9/teaching-presentation",
+      "version": "0.0.2",
+      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+    }
+  },
+  {
+    "id": "skillhub-micro-lesson-teacher",
+    "name": "教学设计·微课习题讲解",
+    "category": "teaching",
+    "categoryLabel": "教学",
+    "icon": "▤",
+    "color": "blue",
+    "description": "围绕一个知识点设计短时微课，配套准备讲稿和例题。",
+    "tags": [
+      "微课",
+      "例题讲解",
+      "授课讲稿"
+    ],
+    "level": "中小学",
+    "use": "准备习题讲解、公开课片段或课后微课。",
+    "inputs": "学科、学段、知识点和需要讲解的例题。",
+    "outputs": "教学目标、课件提纲、逐页讲稿及课后练习。",
+    "featured": false,
+    "added": "2026-12-11",
+    "author": "user_738c00b9",
+    "source": {
+      "platform": "skillhub",
+      "url": "https://skillhub.cn/skills/user_738c00b9/micro-lesson-teacher",
+      "version": "0.1.3",
+      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+    }
+  },
+  {
+    "id": "skillhub-curriculum-standard",
+    "name": "职业教育课程标准编制",
+    "category": "teaching",
+    "categoryLabel": "教学",
+    "icon": "▤",
+    "color": "blue",
+    "description": "根据人才培养方案和专业教学要求起草职业教育课程标准。",
+    "tags": [
+      "课程标准",
+      "高职",
+      "项目化课程"
+    ],
+    "level": "职业教育",
+    "use": "中高职教研组需要编制或更新专业课程标准。",
+    "inputs": "人才培养方案、专业标准、课程性质和预期能力目标。",
+    "outputs": "可编辑的课程标准文档，包含目标、教学内容和评价建议。",
+    "featured": false,
+    "added": "2026-12-11",
+    "author": "user_638acef9",
+    "source": {
+      "platform": "skillhub",
+      "url": "https://skillhub.cn/skills/user_638acef9/curriculum-standard",
+      "version": "1.7.0",
+      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+    }
+  },
+  {
+    "id": "skillhub-learning-feynman",
+    "name": "费曼·学习表达",
+    "category": "learning",
+    "categoryLabel": "学习",
+    "icon": "◉",
+    "color": "orange",
+    "description": "通过用自己的话解释概念，找出理解断点并重新组织表达。",
+    "tags": [
+      "费曼学习法",
+      "概念理解",
+      "知识复述"
+    ],
+    "level": "学习者与教师",
+    "use": "复习复杂知识，或准备向同伴讲清楚一个概念。",
+    "inputs": "一个概念或主题、已有解释和最难理解的部分。",
+    "outputs": "便于理解的概念说明和需要继续澄清的问题。",
+    "featured": false,
+    "added": "2026-12-11",
+    "author": "user_863b76c8",
+    "source": {
+      "platform": "skillhub",
+      "url": "https://skillhub.cn/skills/user_863b76c8/learning-feynman",
+      "version": "1.0.0",
+      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+    }
+  },
+  {
+    "id": "skillhub-eduai-speaking-scenario-dialogue",
+    "name": "英语口语情景对话生成器",
+    "category": "learning",
+    "categoryLabel": "学习",
+    "icon": "◉",
+    "color": "orange",
+    "description": "把口语主题设计成学生能互动完成的英语角色任务。",
+    "tags": [
+      "英语口语",
+      "情境对话",
+      "角色扮演"
+    ],
+    "level": "小学英语",
+    "use": "小学英语口语课、双师课或课后对话练习。",
+    "inputs": "教材、口语主题、学生年级和语言目标。",
+    "outputs": "角色、沟通任务、表达支架和评价要点。",
+    "featured": false,
+    "added": "2026-12-11",
+    "author": "user_cff04dbb",
+    "source": {
+      "platform": "skillhub",
+      "url": "https://skillhub.cn/skills/user_cff04dbb/eduai-speaking-scenario-dialogue",
+      "version": "1.0.0",
+      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+    }
+  },
+  {
+    "id": "skillhub-aih-classroom-learning-scaffolds",
+    "name": "学习支架卡",
+    "category": "learning",
+    "categoryLabel": "学习",
+    "icon": "◉",
+    "color": "orange",
+    "description": "围绕学习难点设计提示、示例和可逐步撤除的支架卡。",
+    "tags": [
+      "学习支架",
+      "提示卡",
+      "支架撤除"
+    ],
+    "level": "课堂教师",
+    "use": "学生遇到共同难点，需要在保留独立思考空间的同时获得提示。",
+    "inputs": "学习任务、关键难点与学生已有基础。",
+    "outputs": "可用于课堂的支架卡及逐步减少提示的建议。",
+    "featured": false,
+    "added": "2026-12-11",
+    "author": "极睿科技-AI专家",
+    "source": {
+      "platform": "skillhub",
+      "url": "https://skillhub.cn/skills/infimind/aih-classroom-learning-scaffolds",
+      "version": "1.0.0",
+      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+    }
+  },
+  {
+    "id": "skillhub-evaluation-rubrics-generating",
+    "name": "课堂评价量规生成",
+    "category": "assessment",
+    "categoryLabel": "学习评价",
+    "icon": "✓",
+    "color": "green",
+    "description": "从教案提取学习目标和活动，生成可编辑的课堂评价量规。",
+    "tags": [
+      "课堂评价",
+      "评分量规",
+      "Excel"
+    ],
+    "level": "课堂教师",
+    "use": "需要把学习目标转成课堂上可以观察和记录的指标。",
+    "inputs": "教案、学习目标、学情分析或相关文件。",
+    "outputs": "包含过程与结果评价维度的 Excel 量规模板。",
+    "featured": false,
+    "added": "2026-12-11",
+    "author": "user_638acef9",
+    "source": {
+      "platform": "skillhub",
+      "url": "https://skillhub.cn/skills/user_638acef9/evaluation-rubrics-generating",
+      "version": "0.0.1",
+      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+    }
+  },
+  {
+    "id": "skillhub-lesson-plan-eval",
+    "name": "教案评估",
+    "category": "assessment",
+    "categoryLabel": "学习评价",
+    "icon": "✓",
+    "color": "green",
+    "description": "检查现有教案的目标、问题链、活动和评价是否互相支持。",
+    "tags": [
+      "教案评估",
+      "教学评一致性",
+      "评课"
+    ],
+    "level": "教师与教研员",
+    "use": "课前审阅教案，或教研组共同讨论修改方案。",
+    "inputs": "教案、年级学科和适用的教学标准。",
+    "outputs": "教案审阅意见、定位到环节的问题和修改建议。",
+    "featured": false,
+    "added": "2026-12-11",
+    "author": "user_638acef9",
+    "source": {
+      "platform": "skillhub",
+      "url": "https://skillhub.cn/skills/user_638acef9/lesson-plan-eval",
+      "version": "0.5.2",
+      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+    }
+  },
+  {
+    "id": "skillhub-skill-class-observe-eval",
+    "name": "专业评课技能",
+    "category": "assessment",
+    "categoryLabel": "学习评价",
+    "icon": "✓",
+    "color": "green",
+    "description": "把观课材料整理成课堂结构、学习行为和教学策略的观察报告。",
+    "tags": [
+      "课堂观察",
+      "听评课",
+      "议课"
+    ],
+    "level": "教研与观课",
+    "use": "教师同行听课后需要整理证据并开展议课。",
+    "inputs": "去标识化的听课记录、课堂纪要或录像描述。",
+    "outputs": "按课堂观察维度组织的评课报告和研讨议题。",
+    "featured": false,
+    "added": "2026-12-11",
+    "author": "user_4c89ba3d",
+    "source": {
+      "platform": "skillhub",
+      "url": "https://skillhub.cn/skills/user_4c89ba3d/skill-class-observe-eval",
+      "version": "1.0.0",
+      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+    }
+  },
+  {
+    "id": "skillhub-kyxt",
+    "name": "基础教育研究选题专家",
+    "category": "research",
+    "categoryLabel": "教育研究",
+    "icon": "⌕",
+    "color": "pink",
+    "description": "把实际教学困惑收敛成可研究的问题，并梳理课题范围与可行性。",
+    "tags": [
+      "课题选题",
+      "开题准备",
+      "研究问题"
+    ],
+    "level": "基础教育",
+    "use": "准备基础教育课题、开题或校本研究。",
+    "inputs": "学科、学段、教学困惑或已有候选课题。",
+    "outputs": "选题建议、研究问题和可行性讨论要点。",
+    "featured": false,
+    "added": "2026-12-11",
+    "author": "user_b0ac8c86",
+    "source": {
+      "platform": "skillhub",
+      "url": "https://skillhub.cn/skills/user_b0ac8c86/kyxt",
+      "version": "2.0.0",
+      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+    }
+  },
+  {
+    "id": "skillhub-preschool-research-copilot",
+    "name": "幼儿园课题全周期共创",
+    "category": "research",
+    "categoryLabel": "教育研究",
+    "icon": "⌕",
+    "color": "pink",
+    "description": "为幼儿园教研提供从研究设计到整理结题材料的写作支持。",
+    "tags": [
+      "幼儿园教研",
+      "课题申报",
+      "结题材料"
+    ],
+    "level": "学前教育",
+    "use": "园所开展课题申报、实施记录、中期检查或结题。",
+    "inputs": "课题阶段、去标识化研究材料、现有模板或反馈。",
+    "outputs": "阶段性研究文稿、研究工具建议或材料核对清单。",
+    "featured": false,
+    "added": "2026-12-11",
+    "author": "user_aed122a4",
+    "license": "仅限非商业使用",
+    "source": {
+      "platform": "skillhub",
+      "url": "https://skillhub.cn/skills/user_aed122a4/preschool-research-copilot",
+      "version": "0.1.1",
+      "note": "原发布者注明仅限非商业使用，禁止修改和再分发。请在原页面查看完整授权。"
+    }
+  },
+  {
+    "id": "skillhub-evidence-based-teaching-optimizer",
+    "name": "教学设计优化",
+    "category": "research",
+    "categoryLabel": "教育研究",
+    "icon": "⌕",
+    "color": "pink",
+    "description": "用课堂观察和量化数据定位教学问题，整理有证据支撑的调整建议。",
+    "tags": [
+      "循证教研",
+      "课堂诊断",
+      "教学反思"
+    ],
+    "level": "教师与教研员",
+    "use": "教研组复盘一节课或需要根据已有课堂证据调整设计。",
+    "inputs": "去标识化的课堂数据、教学目标与现有流程。",
+    "outputs": "主要发现、证据摘要和可用的提问或活动建议。",
+    "featured": false,
+    "added": "2026-12-11",
+    "author": "user_5fb53b05",
+    "source": {
+      "platform": "skillhub",
+      "url": "https://skillhub.cn/skills/user_5fb53b05/evidence-based-teaching-optimizer",
+      "version": "1.0.2",
+      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+    }
+  },
+  {
+    "id": "skillhub-z-learning-analytics",
+    "name": "学情分析助手",
+    "category": "analytics",
+    "categoryLabel": "学习分析",
+    "icon": "▥",
+    "color": "yellow",
+    "description": "从得分和错题模式整理班级层面的知识薄弱点与辅导建议。",
+    "tags": [
+      "学情分析",
+      "错题归纳",
+      "班级薄弱点"
+    ],
+    "level": "课堂教师",
+    "use": "根据作业或测验的汇总结果调整课堂讲练安排。",
+    "inputs": "去标识化的得分、错题分类和知识点数据。",
+    "outputs": "结构化学情摘要、薄弱主题和后续教学建议。",
+    "featured": false,
+    "added": "2026-12-11",
+    "author": "user_af163eaa",
+    "source": {
+      "platform": "skillhub",
+      "url": "https://skillhub.cn/skills/user_af163eaa/z-learning-analytics",
+      "version": "1.0.1",
+      "note": "建议用班级汇总或去标识化数据，并由教师结合课堂证据复核结论。"
+    }
+  },
+  {
+    "id": "skillhub-k12-ai-literacy-coach",
+    "name": "K12 AI 素养教学助手",
+    "category": "ai-literacy",
+    "categoryLabel": "AI 素养",
+    "icon": "✧",
+    "color": "lavender",
+    "description": "把中小学 AI 素养目标转化成教案、单元活动和评价任务。",
+    "tags": [
+      "AI 素养",
+      "人工智能课程",
+      "表现性任务"
+    ],
+    "level": "中小学",
+    "use": "设计 AI 素养课、项目任务或校内课程地图。",
+    "inputs": "学段、素养主题、课时和学生已有经验。",
+    "outputs": "教案或单元活动、评价量规和课标对齐提示。",
+    "featured": false,
+    "added": "2026-12-11",
+    "author": "user_cae83fba",
+    "source": {
+      "platform": "skillhub",
+      "url": "https://skillhub.cn/skills/user_cae83fba/k12-ai-literacy-coach",
+      "version": "1.2.0",
+      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+    }
+  },
+  {
+    "id": "skillhub-voc-teacher-ai-literacy",
+    "name": "教师AI素养培训设计师",
+    "category": "ai-literacy",
+    "categoryLabel": "AI 素养",
+    "icon": "✧",
+    "color": "lavender",
+    "description": "为职业院校教师设计 AI 素养培训，按基础和岗位任务安排内容。",
+    "tags": [
+      "教师培训",
+      "AI 素养",
+      "职业教育"
+    ],
+    "level": "职业院校教师",
+    "use": "教研组策划教师发展培训或校内实践工作坊。",
+    "inputs": "参训教师、现有能力、专业场景和培训时长。",
+    "outputs": "含分阶段活动和练习任务的培训方案。",
+    "featured": false,
+    "added": "2026-12-11",
+    "author": "user_0898a299",
+    "source": {
+      "platform": "skillhub",
+      "url": "https://skillhub.cn/skills/user_0898a299/voc-teacher-ai-literacy",
+      "version": "1.1.1",
+      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+    }
   }
 ]

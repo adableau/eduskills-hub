@@ -5,6 +5,8 @@ const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 }[char]));
 const nameOrder = new Intl.Collator('zh-CN');
+const originNames = { native: '本站原创', github: 'GitHub 收录', skillhub: 'SkillHub 收录' };
+const featuredIds = ['ai-lesson-planner', 'spaced-practice-scheduler', 'skillhub-evaluation-rubrics-generating'];
 const categoryButtons = document.querySelectorAll('#categoryGrid [data-category]');
 const modal = $('#skillModal');
 const modalContent = $('#modalContent');
@@ -26,17 +28,18 @@ function searchFields(skill) {
 
 function prepareSkill(skill) {
   const localized = { ...skill, ...skill.zh };
-  const fields = [...searchFields(localized), ...searchFields(skill), skill.id, skill.category, skill.author];
+  const origin = skill.source?.platform ?? (skill.source ? 'github' : 'native');
+  const fields = [...searchFields(localized), ...searchFields(skill), skill.id, skill.category, skill.author, originNames[origin]];
   const searchText = fields.map(field => {
     const normalized = normalizeSearch(field);
     const compact = normalized.replace(/(?<=\p{Script=Han}) (?=[a-z0-9])|(?<=[a-z0-9]) (?=\p{Script=Han})/gu, '');
     return `${normalized}\n${compact}`;
   }).join('\n');
-  return { ...skill, localized, searchText };
+  return { ...skill, localized, origin, searchText };
 }
 
 function card(skill) {
-  const { name, description, categoryLabel, tags, time } = skill.localized;
+  const { name, description, categoryLabel, tags } = skill.localized;
   const id = escapeHTML(skill.id);
   return `
     <article class="skill-card">
@@ -51,7 +54,7 @@ function card(skill) {
       </button>
       <div class="tag-row">${tags.slice(0, 2).map(tag => `<span>${escapeHTML(tag)}</span>`).join('')}</div>
       <div class="card-bottom">
-        <span>${skill.source ? '第三方技能' : `◷ ${escapeHTML(time)}`}</span>
+        <span>${originNames[skill.origin]}${skill.origin === 'github' ? ' · ZIP' : ''}</span>
         <button data-open="${id}">查看详情 <b>→</b></button>
       </div>
     </article>`;
@@ -62,10 +65,20 @@ function render() {
 
   const normalizedQuery = normalizeSearch(query);
   const terms = normalizedQuery.split(' ').filter(Boolean);
-  const results = skills.filter(skill =>
-    (activeCategory === 'all' || skill.category === activeCategory) &&
+  const origin = $('#sourceSelect').value;
+  const downloads = $('#downloadOnly').checked;
+  const matches = skills.filter(skill =>
+    (origin === 'all' || skill.origin === origin) &&
+    (!downloads || skill.origin === 'github') &&
     terms.every(term => skill.searchText.includes(term))
   );
+  const results = matches.filter(skill => activeCategory === 'all' || skill.category === activeCategory);
+  const counts = new Map();
+  for (const skill of matches) counts.set(skill.category, (counts.get(skill.category) ?? 0) + 1);
+  for (const button of categoryButtons) {
+    const { category } = button.dataset;
+    button.querySelector('[data-count]').textContent = category === 'all' ? matches.length : (counts.get(category) ?? 0);
+  }
 
   const sort = $('#sortSelect').value;
   if (sort === 'az') results.sort((a, b) => nameOrder.compare(a.localized.name, b.localized.name));
@@ -76,7 +89,17 @@ function render() {
   $('#skillsGrid').hidden = results.length === 0;
   $('#emptyState').hidden = results.length !== 0;
   $('#resultCount').textContent = `显示 ${results.length} 项，共 ${skills.length} 项技能`;
-  $('#clearFilters').style.visibility = normalizedQuery || activeCategory !== 'all' ? 'visible' : 'hidden';
+  $('#clearFilters').hidden = !normalizedQuery && activeCategory === 'all' && origin === 'all' && !downloads;
+}
+
+function renderFeatured() {
+  const featured = featuredIds.map(id => skills.find(skill => skill.id === id)).filter(Boolean);
+  $('#featuredSkills').innerHTML = featured.map(skill => `
+    <a class="featured-item" href="${SKILL_HASH}${escapeHTML(skill.id)}">
+      <span class="skill-symbol ${escapeHTML(skill.color)}" aria-hidden="true">${escapeHTML(skill.icon)}</span>
+      <div><strong>${escapeHTML(skill.localized.name)}</strong><small>${escapeHTML(skill.localized.categoryLabel)} · ${originNames[skill.origin]}</small></div>
+      <span aria-hidden="true">↗</span>
+    </a>`).join('');
 }
 
 function setCategory(category) {
@@ -102,7 +125,16 @@ function openSkill(skill) {
   const { categoryLabel, level, name, description, tags, use, inputs, outputs, instructions } = skill.localized;
   const { source } = skill;
   const prompt = `请读取我提供的 ${skill.id} 技能文件夹及其中的 SKILL.md，按里面的说明完成下面的任务，并按需读取配套文件。如果缺少关键信息，请先向我确认。\n\n我的任务：[填写你的具体任务]`;
-  const resourceDetails = source ? `
+  const resourceDetails = skill.origin === 'skillhub' ? `
+    <div class="instructions-head">
+      <h3>获取技能</h3>
+      <span>${escapeHTML(skill.license || '许可见原页面')}${source.version ? ` · v${escapeHTML(source.version)}` : ''}</span>
+    </div>
+    <p class="modal-description">${escapeHTML(source.note)}</p>
+    <div class="modal-actions">
+      <a class="btn btn-primary" href="${escapeHTML(source.url)}" target="_blank" rel="noopener noreferrer">在 SkillHub 查看 ↗</a>
+      <span class="modal-author">发布者 ${escapeHTML(skill.author)} · SkillHub 收录</span>
+    </div>` : source ? `
     <div class="instructions-head">
       <h3>使用提示</h3>
       <span>${escapeHTML(skill.license)}</span>
@@ -206,7 +238,7 @@ async function init() {
     const response = await fetch(DATA_URL);
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     skills = (await response.json()).map(prepareSkill);
-    $('#skillCount').textContent = String(skills.length).padStart(2, '0');
+    renderFeatured();
     render();
     syncSkillFromHash();
   } catch {
@@ -219,15 +251,26 @@ $('#categoryGrid').addEventListener('click', event => {
   if (!button) return;
   setCategory(button.dataset.category);
   render();
-  $('#all-skills').scrollIntoView({ behavior: 'smooth' });
+});
+
+function enterSkill(id, trigger) {
+  if (!skills?.some(skill => skill.id === id)) return false;
+  modalTrigger = trigger;
+  history.pushState({ eduSkillsDetail: true }, '', SKILL_HASH + id);
+  syncSkillFromHash();
+  return true;
+}
+
+document.querySelector('main').addEventListener('click', event => {
+  const link = event.target.closest('a[href^="#skill-"]');
+  if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.defaultPrevented) return;
+  if (enterSkill(link.hash.slice(SKILL_HASH.length), link)) event.preventDefault();
 });
 
 $('#skillsGrid').addEventListener('click', async event => {
   const trigger = event.target.closest('[data-open]');
   if (trigger) {
-    modalTrigger = trigger;
-    history.pushState({ eduSkillsDetail: true }, '', SKILL_HASH + trigger.dataset.open);
-    syncSkillFromHash();
+    enterSkill(trigger.dataset.open, trigger);
     return;
   }
 
@@ -253,8 +296,12 @@ $('#heroSearch').addEventListener('keydown', event => {
   if (event.key === 'Enter' && !event.isComposing) applySearch(event.target.value, true);
 });
 $('#sortSelect').addEventListener('change', render);
+$('#sourceSelect').addEventListener('change', render);
+$('#downloadOnly').addEventListener('change', render);
 $('#clearFilters').addEventListener('click', () => {
   setCategory('all');
+  $('#sourceSelect').value = 'all';
+  $('#downloadOnly').checked = false;
   applySearch('');
   $('#filterSearch').focus({ preventScroll: true });
 });
@@ -296,9 +343,16 @@ $('#themeToggle').addEventListener('click', () => {
   localStorage.setItem('eduskills-theme', document.body.classList.contains('dark') ? 'dark' : 'light');
 });
 if (localStorage.getItem('eduskills-theme') === 'dark') document.body.classList.add('dark');
-$('#menuToggle').addEventListener('click', () => $('.main-nav').classList.toggle('nav-open'));
+const menuToggle = $('#menuToggle');
+menuToggle.addEventListener('click', () => {
+  const expanded = $('.main-nav').classList.toggle('nav-open');
+  menuToggle.setAttribute('aria-expanded', String(expanded));
+});
 document.querySelectorAll('.main-nav a').forEach(link => {
-  link.addEventListener('click', () => $('.main-nav').classList.remove('nav-open'));
+  link.addEventListener('click', () => {
+    $('.main-nav').classList.remove('nav-open');
+    menuToggle.setAttribute('aria-expanded', 'false');
+  });
 });
 $('#year').textContent = new Date().getFullYear();
 init();

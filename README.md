@@ -20,7 +20,7 @@ Then open http://localhost:8000.
 The portal is published from the `main` branch of [adableau/eduskills-hub](https://github.com/adableau/eduskills-hub) to [GitHub Pages](https://adableau.github.io/eduskills-hub/). GitHub Actions is the publishing source. The workflow in `.github/workflows/deploy.yml` deploys every push to `main` and can also be started manually.
 
 ## Connect the Skills repository
-The portal currently uses the bundled `data/skills.json` catalogue. To keep the first release simple and reliable, catalogue updates are committed to this repository. A later workflow can generate this JSON index from the separate `education-skills` repository.
+The portal uses the bundled `data/skills.json` catalogue. SkillHub records have `source.platform: "skillhub"`, a version, an introduction, and a link to the public listing. They are reviewed and updated in this repository. The browser loads the local catalogue, and SkillHub packages remain available from the upstream listings.
 
 ## Contributing
 
