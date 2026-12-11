@@ -1,4 +1,4 @@
-const DATA_URL = 'data/skills.json';
+const DATA_URL = 'data/skills.json?v=20261211-downloads';
 const SKILL_HASH = '#skill-';
 const legacyPages = { '#about': 'about.html', '#how-it-works': 'guide.html', '#collections': 'collections.html', '#contribute': 'contribute.html' };
 if (legacyPages[location.hash]) location.replace(legacyPages[location.hash]);
