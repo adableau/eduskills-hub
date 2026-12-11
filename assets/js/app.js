@@ -1,5 +1,7 @@
 const DATA_URL = 'data/skills.json';
 const SKILL_HASH = '#skill-';
+const legacyPages = { '#about': 'about.html', '#how-it-works': 'guide.html', '#collections': 'collections.html', '#contribute': 'contribute.html' };
+if (legacyPages[location.hash]) location.replace(legacyPages[location.hash]);
 const $ = selector => document.querySelector(selector);
 const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
@@ -54,7 +56,7 @@ function card(skill) {
       </button>
       <div class="tag-row">${tags.slice(0, 2).map(tag => `<span>${escapeHTML(tag)}</span>`).join('')}</div>
       <div class="card-bottom">
-        <span>${originNames[skill.origin]}${skill.origin === 'github' ? ' · ZIP' : ''}</span>
+        <span>${originNames[skill.origin]}${downloadURL(skill) ? ' · ZIP' : ''}</span>
         <button data-open="${id}">查看详情 <b>→</b></button>
       </div>
     </article>`;
@@ -69,7 +71,7 @@ function render() {
   const downloads = $('#downloadOnly').checked;
   const matches = skills.filter(skill =>
     (origin === 'all' || skill.origin === origin) &&
-    (!downloads || skill.origin === 'github') &&
+    (!downloads || Boolean(downloadURL(skill))) &&
     terms.every(term => skill.searchText.includes(term))
   );
   const results = matches.filter(skill => activeCategory === 'all' || skill.category === activeCategory);
@@ -119,32 +121,35 @@ function applySearch(value, jumpToResults = false) {
   if (jumpToResults && value.trim()) $('#all-skills').scrollIntoView({ behavior: 'smooth' });
 }
 
+function downloadURL(skill) {
+  return skill.download?.url || (skill.origin === 'github' ? `downloads/skills/${encodeURIComponent(skill.id)}.zip` : null);
+}
+
+function usagePrompt(skill) {
+  const url = new URL(downloadURL(skill), location.href).href;
+  return `请使用「${skill.localized.name}」技能协助我完成任务。\n\n完整技能包：${url}\n${skill.download?.version ? `版本：${skill.download.version}\n` : ''}\n请下载并解压完整 ZIP，先阅读 SKILL.md，按需读取 references、scripts、assets 等配套文件，并确认所需依赖与配置。若你无法访问链接或解压文件，请告诉我，我会上传完整包。不要仅根据网页简介假装已加载技能。\n\n我的任务：[填写具体任务]\n学段／对象：[填写]\n目标和材料：[填写或附上文件]\n希望的输出：[填写]\n\n请遵循技能说明和许可要求，缺少关键信息时先向我确认，以中文输出，并标明需要人工复核的内容。`;
+}
+
 function openSkill(skill) {
   if (activeSkill === skill) return;
   activeSkill = skill;
   const { categoryLabel, level, name, description, tags, use, inputs, outputs, instructions } = skill.localized;
   const { source } = skill;
-  const prompt = `请读取我提供的 ${skill.id} 技能文件夹及其中的 SKILL.md，按里面的说明完成下面的任务，并按需读取配套文件。如果缺少关键信息，请先向我确认。\n\n我的任务：[填写你的具体任务]`;
-  const resourceDetails = skill.origin === 'skillhub' ? `
-    <div class="instructions-head">
-      <h3>获取技能</h3>
-      <span>${escapeHTML(skill.license || '许可见原页面')}${source.version ? ` · v${escapeHTML(source.version)}` : ''}</span>
-    </div>
-    <p class="modal-description">${escapeHTML(source.note)}</p>
-    <div class="modal-actions">
-      <a class="btn btn-primary" href="${escapeHTML(source.url)}" target="_blank" rel="noopener noreferrer">在 SkillHub 查看 ↗</a>
-      <span class="modal-author">发布者 ${escapeHTML(skill.author)} · SkillHub 收录</span>
-    </div>` : source ? `
+  const prompt = downloadURL(skill) ? usagePrompt(skill) : '';
+  const resourceDetails = source ? `
     <div class="instructions-head">
       <h3>使用提示</h3>
-      <span>${escapeHTML(skill.license)}</span>
+      <span>${escapeHTML(skill.license || '遵循包内及发布页许可')}${source.version ? ` · v${escapeHTML(source.version)}` : ''}</span>
     </div>
     <p class="modal-description">${escapeHTML(source.note)}</p>
-    <p class="modal-description">点击「使用技能」下载完整 ZIP。支持导入技能包的智能体可直接导入 ZIP；其他情况下，请解压后把整个技能文件夹交给智能体，并发送下方提示。</p>
+    <p class="modal-description">点击「使用技能」下载完整 ZIP，或复制链接与提示词交给支持联网下载的智能体。也可手动上传 ZIP，或解压后导入整个技能文件夹；具体方式取决于智能体的文件支持能力。</p>
+    ${skill.download ? `<p class="package-info">由 SkillHub 官方接口提供 · ${skill.download.files} 个文件 · 已核对技能正文与配套文件（${escapeHTML(skill.download.verified)}）</p>` : ''}
     <pre class="instructions" id="agentPrompt">${escapeHTML(prompt)}</pre>
     <div class="modal-actions">
-      <a class="btn btn-primary" href="downloads/skills/${encodeURIComponent(skill.id)}.zip" download>使用技能</a>
-      <button class="btn btn-outline" id="copyAgentPrompt">复制使用提示</button>
+      <a class="btn btn-primary" href="${escapeHTML(downloadURL(skill))}" download>使用技能</a>
+      <button class="btn btn-outline" id="copyAgentPrompt">复制链接与提示词</button>
+      <button class="btn btn-outline" id="copyDownloadLink">复制下载链接</button>
+      <a href="${escapeHTML(source.url)}" target="_blank" rel="noopener noreferrer">原发布页 ↗</a>
       <span class="modal-author">原作者 ${escapeHTML(skill.author)} · 收录于 ${escapeHTML(skill.added)}</span>
     </div>` : `
     <div class="instructions-head"><h3>技能说明</h3><span>${escapeHTML(skill.license)}</span></div>
@@ -328,7 +333,12 @@ modalContent.addEventListener('click', async event => {
   if (button.id === 'copyAgentPrompt') {
     const copied = await copyText($('#agentPrompt').textContent);
     button.textContent = copied ? '已复制 ✓' : '复制失败，请手动复制';
-    setTimeout(() => { button.textContent = '复制使用提示'; }, 1500);
+    setTimeout(() => { button.textContent = '复制链接与提示词'; }, 1500);
+  }
+  if (button.id === 'copyDownloadLink') {
+    const copied = await copyText(new URL(downloadURL(activeSkill), location.href).href);
+    button.textContent = copied ? '已复制 ✓' : '复制失败，请从上方提示词复制';
+    setTimeout(() => { button.textContent = '复制下载链接'; }, 1500);
   }
   if (button.id === 'copySkill') {
     const copied = await copyText(activeSkill.instructions);
@@ -338,21 +348,4 @@ modalContent.addEventListener('click', async event => {
   if (button.id === 'downloadSkill') download(activeSkill.instructions, `${activeSkill.id}-SKILL.md`);
 });
 
-$('#themeToggle').addEventListener('click', () => {
-  document.body.classList.toggle('dark');
-  localStorage.setItem('eduskills-theme', document.body.classList.contains('dark') ? 'dark' : 'light');
-});
-if (localStorage.getItem('eduskills-theme') === 'dark') document.body.classList.add('dark');
-const menuToggle = $('#menuToggle');
-menuToggle.addEventListener('click', () => {
-  const expanded = $('.main-nav').classList.toggle('nav-open');
-  menuToggle.setAttribute('aria-expanded', String(expanded));
-});
-document.querySelectorAll('.main-nav a').forEach(link => {
-  link.addEventListener('click', () => {
-    $('.main-nav').classList.remove('nav-open');
-    menuToggle.setAttribute('aria-expanded', 'false');
-  });
-});
-$('#year').textContent = new Date().getFullYear();
 init();

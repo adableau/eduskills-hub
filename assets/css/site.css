@@ -278,3 +278,16 @@ kbd { border: 1px solid var(--line); padding: 0 7px; border-radius: 5px; font-si
   .modal-author { margin-left: 0; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body { min-height: 100dvh; display: flex; flex-direction: column; }
+main { flex: 1; }
+.main-nav a[aria-current="page"] { color: var(--accent); font-weight: 700; text-decoration: underline; text-underline-offset: 7px; }
+.page-breadcrumb { max-width: 1200px; margin: 28px auto 0; padding-inline: var(--gutter); color: var(--muted); font-size: 14px; }
+.standalone-page .section { margin-block: 32px 64px; }
+.guide-note { margin-top: 28px; padding: 24px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.guide-note ol { padding-left: 24px; }
+.guide-note li { margin-block: 10px; }
+.package-info { color: var(--muted); font-size: 13px; margin-block: 12px; }
+.instructions { font-size: 14px; }
+
+.page-title { font-size: clamp(26px, 4vw, 36px); line-height: 1.3; }

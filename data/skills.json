@@ -492,6 +492,16 @@
       "url": "https://skillhub.cn/skills/user_ce3f2ee1/pbl-project-design-pro",
       "version": "1.0.0",
       "note": "原版包含模板和 Word 导出脚本，运行要求见发布页。"
+    },
+    "download": {
+      "url": "https://api.skillhub.cn/api/v1/download?slug=pbl-project-design-pro&version=1.0.0",
+      "version": "1.0.0",
+      "files": 12,
+      "bytes": 60663,
+      "sha256": "f5061a13e8b2da807bab562a938c3efaedc736feb1db2ff3bd796f9a9c5f4287",
+      "verified": "2026-12-11",
+      "delivery": "upstream",
+      "metadataDifferences": []
     }
   },
   {
@@ -518,7 +528,17 @@
       "platform": "skillhub",
       "url": "https://skillhub.cn/skills/user_c774f8e9/course-knowledge-graph-plan",
       "version": "1.0.3",
-      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+      "note": "完整包保留原版文件结构，运行要求和许可请阅读包内说明及原发布页。"
+    },
+    "download": {
+      "url": "https://api.skillhub.cn/api/v1/download?slug=course-knowledge-graph-plan&version=1.0.3",
+      "version": "1.0.3",
+      "files": 5,
+      "bytes": 12527,
+      "sha256": "26928984479d52b546831f1fb37d5c3e8b0830a12a1809cba63065cfc05a846d",
+      "verified": "2026-12-11",
+      "delivery": "upstream",
+      "metadataDifferences": []
     }
   },
   {
@@ -546,6 +566,16 @@
       "url": "https://skillhub.cn/skills/user_638acef9/exam-evaluator",
       "version": "1.3.1",
       "note": "仅凭试题内容只能审阅设计；实际难度、区分度需用真实作答数据估计。"
+    },
+    "download": {
+      "url": "https://api.skillhub.cn/api/v1/download?slug=exam-evaluator&version=1.3.1",
+      "version": "1.3.1",
+      "files": 16,
+      "bytes": 44570,
+      "sha256": "4956c62ff45d597bb225c6dd71f8f10896f6f83f0a8aa6d60cd21e8316167da6",
+      "verified": "2026-12-11",
+      "delivery": "upstream",
+      "metadataDifferences": []
     }
   },
   {
@@ -574,6 +604,16 @@
       "url": "https://skillhub.cn/skills/user_9b6e0382/satloot-score-analysis",
       "version": "0.1.0",
       "note": "建议优先使用去标识化数据和班级汇总，学生成绩与排名仅供教师内部分析。"
+    },
+    "download": {
+      "url": "https://api.skillhub.cn/api/v1/download?slug=satloot-score-analysis&version=0.1.0",
+      "version": "0.1.0",
+      "files": 8,
+      "bytes": 34449,
+      "sha256": "9977407014629896d8b4df0c5b187d5fea812d6cc5a4d931dc006286a9a696aa",
+      "verified": "2026-12-11",
+      "delivery": "upstream",
+      "metadataDifferences": []
     }
   },
   {
@@ -601,6 +641,16 @@
       "url": "https://skillhub.cn/skills/user_1d7bafe8/audit-survey-question",
       "version": "1.0.0",
       "note": "适合发放前审读，信效度仍需通过试测和数据分析检验。"
+    },
+    "download": {
+      "url": "https://api.skillhub.cn/api/v1/download?slug=audit-survey-question&version=1.0.0",
+      "version": "1.0.0",
+      "files": 5,
+      "bytes": 27934,
+      "sha256": "858ac5c7ed0c8b64f8824cd7b4299528b32627fdeaa96b5b712028ecd2e45a12",
+      "verified": "2026-12-11",
+      "delivery": "upstream",
+      "metadataDifferences": []
     }
   },
   {
@@ -628,6 +678,16 @@
       "url": "https://skillhub.cn/skills/user_fde52513/sr-search-builder",
       "version": "1.0.1",
       "note": "原版主要支持 PubMed、Embase 和 Web of Science。教育学的 ERIC、知网等数据库需要另行调整和测试检索式。"
+    },
+    "download": {
+      "url": "https://api.skillhub.cn/api/v1/download?slug=sr-search-builder&version=1.0.1",
+      "version": "1.0.1",
+      "files": 10,
+      "bytes": 29291,
+      "sha256": "4d5c63068017e0ca1d995ba6584fc66a2cc8b17a5e6d8a5e8a47f1d7c0209159",
+      "verified": "2026-12-11",
+      "delivery": "upstream",
+      "metadataDifferences": []
     }
   },
   {
@@ -655,6 +715,18 @@
       "url": "https://skillhub.cn/skills/user_ae71b645/systematic-review-screener",
       "version": "1.0.3",
       "note": "保留人工复核和筛选理由，并为摘要无法判定的记录安排全文筛选。"
+    },
+    "download": {
+      "url": "https://api.skillhub.cn/api/v1/download?slug=systematic-review-screener&version=1.0.3",
+      "version": "1.0.3",
+      "files": 6,
+      "bytes": 14714,
+      "sha256": "f222aca97fab809a531b68ad9f861d81d55c0c27d686af19f87ea7b2eebeac16",
+      "verified": "2026-12-11",
+      "delivery": "upstream",
+      "metadataDifferences": [
+        "_meta.json"
+      ]
     }
   },
   {
@@ -683,6 +755,16 @@
       "url": "https://skillhub.cn/skills/kunlungrowth/kg-evaluation",
       "version": "1.0.1",
       "note": "原版是通用评估技能。用于教育场景时，请用本地课程目标和人工审核标准定义测试用例。"
+    },
+    "download": {
+      "url": "https://api.skillhub.cn/api/v1/download?slug=kg-evaluation&version=1.0.1",
+      "version": "1.0.1",
+      "files": 2,
+      "bytes": 5847,
+      "sha256": "41e06258b1337cea8407ec01477a983ac4e67d0b3336dc2edf48baa812358211",
+      "verified": "2026-12-11",
+      "delivery": "upstream",
+      "metadataDifferences": []
     }
   },
   {
@@ -709,7 +791,17 @@
       "platform": "skillhub",
       "url": "https://skillhub.cn/skills/org-3plub05j/teacher-prep-skill",
       "version": "1.0.0",
-      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+      "note": "完整包保留原版文件结构，运行要求和许可请阅读包内说明及原发布页。"
+    },
+    "download": {
+      "url": "https://api.skillhub.cn/api/v1/download?slug=teacher-prep-skill&version=1.0.0",
+      "version": "1.0.0",
+      "files": 15,
+      "bytes": 85458,
+      "sha256": "bfba5a1f82418f7a0d0b9f8b20e575e6c295cc3d470a407192549f980f9c23e4",
+      "verified": "2026-12-11",
+      "delivery": "upstream",
+      "metadataDifferences": []
     }
   },
   {
@@ -736,7 +828,17 @@
       "platform": "skillhub",
       "url": "https://skillhub.cn/skills/user_638acef9/teaching-presentation",
       "version": "0.0.2",
-      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+      "note": "完整包保留原版文件结构，运行要求和许可请阅读包内说明及原发布页。"
+    },
+    "download": {
+      "url": "https://api.skillhub.cn/api/v1/download?slug=teaching-presentation&version=0.0.2",
+      "version": "0.0.2",
+      "files": 8,
+      "bytes": 35174,
+      "sha256": "ce83f0453f23a3febe84595fee9a7c002d2377025f0f2ec7d95ccaecc686d7d9",
+      "verified": "2026-12-11",
+      "delivery": "upstream",
+      "metadataDifferences": []
     }
   },
   {
@@ -763,7 +865,17 @@
       "platform": "skillhub",
       "url": "https://skillhub.cn/skills/user_738c00b9/micro-lesson-teacher",
       "version": "0.1.3",
-      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+      "note": "完整包保留原版文件结构，运行要求和许可请阅读包内说明及原发布页。"
+    },
+    "download": {
+      "url": "https://api.skillhub.cn/api/v1/download?slug=micro-lesson-teacher&version=0.1.3",
+      "version": "0.1.3",
+      "files": 25,
+      "bytes": 146001,
+      "sha256": "384ec0a1175c661a23ff3309b65304f27d6e546c05415fedff59e190ff3fc708",
+      "verified": "2026-12-11",
+      "delivery": "upstream",
+      "metadataDifferences": []
     }
   },
   {
@@ -790,7 +902,17 @@
       "platform": "skillhub",
       "url": "https://skillhub.cn/skills/user_638acef9/curriculum-standard",
       "version": "1.7.0",
-      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+      "note": "完整包保留原版文件结构，运行要求和许可请阅读包内说明及原发布页。"
+    },
+    "download": {
+      "url": "https://api.skillhub.cn/api/v1/download?slug=curriculum-standard&version=1.7.0",
+      "version": "1.7.0",
+      "files": 14,
+      "bytes": 409644,
+      "sha256": "a0529b78195d3116705ca661b500e3f4f933e90fe4fd598b897c1b32cf93cb41",
+      "verified": "2026-12-11",
+      "delivery": "upstream",
+      "metadataDifferences": []
     }
   },
   {
@@ -817,7 +939,17 @@
       "platform": "skillhub",
       "url": "https://skillhub.cn/skills/user_863b76c8/learning-feynman",
       "version": "1.0.0",
-      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+      "note": "完整包保留原版文件结构，运行要求和许可请阅读包内说明及原发布页。"
+    },
+    "download": {
+      "url": "https://api.skillhub.cn/api/v1/download?slug=learning-feynman&version=1.0.0",
+      "version": "1.0.0",
+      "files": 7,
+      "bytes": 44792,
+      "sha256": "9159f157cac061805bbb384b5ec400589af23ba3cbec3966ba98081af185ed76",
+      "verified": "2026-12-11",
+      "delivery": "upstream",
+      "metadataDifferences": []
     }
   },
   {
@@ -844,7 +976,17 @@
       "platform": "skillhub",
       "url": "https://skillhub.cn/skills/user_cff04dbb/eduai-speaking-scenario-dialogue",
       "version": "1.0.0",
-      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+      "note": "完整包保留原版文件结构，运行要求和许可请阅读包内说明及原发布页。"
+    },
+    "download": {
+      "url": "https://api.skillhub.cn/api/v1/download?slug=eduai-speaking-scenario-dialogue&version=1.0.0",
+      "version": "1.0.0",
+      "files": 5,
+      "bytes": 6657,
+      "sha256": "6af17848e7e7c7c31b0499077543f82ee022ed016b1c6bdb674d3ef35ca92d38",
+      "verified": "2026-12-11",
+      "delivery": "upstream",
+      "metadataDifferences": []
     }
   },
   {
@@ -871,7 +1013,17 @@
       "platform": "skillhub",
       "url": "https://skillhub.cn/skills/infimind/aih-classroom-learning-scaffolds",
       "version": "1.0.0",
-      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+      "note": "完整包保留原版文件结构，运行要求和许可请阅读包内说明及原发布页。"
+    },
+    "download": {
+      "url": "https://api.skillhub.cn/api/v1/download?slug=aih-classroom-learning-scaffolds&version=1.0.0",
+      "version": "1.0.0",
+      "files": 6,
+      "bytes": 5544,
+      "sha256": "6d6c35cbc7d20fd196cb98501c529a28313a878162d696b63e891f99e8d35bdf",
+      "verified": "2026-12-11",
+      "delivery": "upstream",
+      "metadataDifferences": []
     }
   },
   {
@@ -898,7 +1050,17 @@
       "platform": "skillhub",
       "url": "https://skillhub.cn/skills/user_638acef9/evaluation-rubrics-generating",
       "version": "0.0.1",
-      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+      "note": "完整包保留原版文件结构，运行要求和许可请阅读包内说明及原发布页。"
+    },
+    "download": {
+      "url": "https://api.skillhub.cn/api/v1/download?slug=evaluation-rubrics-generating&version=0.0.1",
+      "version": "0.0.1",
+      "files": 3,
+      "bytes": 10862,
+      "sha256": "892492a6e59905cc5c810f98d9497dd64f1dceb28196cdcaeb4768374e016983",
+      "verified": "2026-12-11",
+      "delivery": "upstream",
+      "metadataDifferences": []
     }
   },
   {
@@ -925,7 +1087,19 @@
       "platform": "skillhub",
       "url": "https://skillhub.cn/skills/user_638acef9/lesson-plan-eval",
       "version": "0.5.2",
-      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+      "note": "完整包保留原版文件结构，运行要求和许可请阅读包内说明及原发布页。"
+    },
+    "download": {
+      "url": "https://api.skillhub.cn/api/v1/download?slug=lesson-plan-eval&version=0.5.2",
+      "version": "0.5.2",
+      "files": 8,
+      "bytes": 22644,
+      "sha256": "296fb206165aa03268807cfeaf0d40f15811811804220d9fccd5654d84834f80",
+      "verified": "2026-12-11",
+      "delivery": "upstream",
+      "metadataDifferences": [
+        "_meta.json"
+      ]
     }
   },
   {
@@ -952,7 +1126,17 @@
       "platform": "skillhub",
       "url": "https://skillhub.cn/skills/user_4c89ba3d/skill-class-observe-eval",
       "version": "1.0.0",
-      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+      "note": "完整包保留原版文件结构，运行要求和许可请阅读包内说明及原发布页。"
+    },
+    "download": {
+      "url": "https://api.skillhub.cn/api/v1/download?slug=skill-class-observe-eval&version=1.0.0",
+      "version": "1.0.0",
+      "files": 10,
+      "bytes": 93706,
+      "sha256": "63bceae6f5bb8959aa5c4f5f756c5f21c9451445d205c26967c9a100ce14f786",
+      "verified": "2026-12-11",
+      "delivery": "upstream",
+      "metadataDifferences": []
     }
   },
   {
@@ -979,7 +1163,17 @@
       "platform": "skillhub",
       "url": "https://skillhub.cn/skills/user_b0ac8c86/kyxt",
       "version": "2.0.0",
-      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+      "note": "完整包保留原版文件结构，运行要求和许可请阅读包内说明及原发布页。"
+    },
+    "download": {
+      "url": "https://api.skillhub.cn/api/v1/download?slug=kyxt&version=2.0.0",
+      "version": "2.0.0",
+      "files": 1,
+      "bytes": 6519,
+      "sha256": "a6a1f87f4e94177cf88831863e93a3b15889bf607781d209c423bb058bd486b2",
+      "verified": "2026-12-11",
+      "delivery": "upstream",
+      "metadataDifferences": []
     }
   },
   {
@@ -1008,6 +1202,16 @@
       "url": "https://skillhub.cn/skills/user_aed122a4/preschool-research-copilot",
       "version": "0.1.1",
       "note": "原发布者注明仅限非商业使用，禁止修改和再分发。请在原页面查看完整授权。"
+    },
+    "download": {
+      "url": "https://api.skillhub.cn/api/v1/download?slug=preschool-research-copilot&version=0.1.1",
+      "version": "0.1.1",
+      "files": 53,
+      "bytes": 137281,
+      "sha256": "975a757e313f8e869180352aaa769f8cf2af90654b5bbe26d39c81a69ffcb781",
+      "verified": "2026-12-11",
+      "delivery": "upstream",
+      "metadataDifferences": []
     }
   },
   {
@@ -1034,7 +1238,17 @@
       "platform": "skillhub",
       "url": "https://skillhub.cn/skills/user_5fb53b05/evidence-based-teaching-optimizer",
       "version": "1.0.2",
-      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+      "note": "完整包保留原版文件结构，运行要求和许可请阅读包内说明及原发布页。"
+    },
+    "download": {
+      "url": "https://api.skillhub.cn/api/v1/download?slug=evidence-based-teaching-optimizer&version=1.0.2",
+      "version": "1.0.2",
+      "files": 9,
+      "bytes": 17543,
+      "sha256": "10546f1f9714257058c42afd64ec3526dc51eaa3c4d7173e541eb0482189f575",
+      "verified": "2026-12-11",
+      "delivery": "upstream",
+      "metadataDifferences": []
     }
   },
   {
@@ -1062,6 +1276,18 @@
       "url": "https://skillhub.cn/skills/user_af163eaa/z-learning-analytics",
       "version": "1.0.1",
       "note": "建议用班级汇总或去标识化数据，并由教师结合课堂证据复核结论。"
+    },
+    "download": {
+      "url": "https://api.skillhub.cn/api/v1/download?slug=z-learning-analytics&version=1.0.1",
+      "version": "1.0.1",
+      "files": 4,
+      "bytes": 2888,
+      "sha256": "ca8356c3eff1fe616778e296e353cf00c8a405f13962599ba70ebca0d6d33afe",
+      "verified": "2026-12-11",
+      "delivery": "upstream",
+      "metadataDifferences": [
+        "_meta.json"
+      ]
     }
   },
   {
@@ -1088,7 +1314,17 @@
       "platform": "skillhub",
       "url": "https://skillhub.cn/skills/user_cae83fba/k12-ai-literacy-coach",
       "version": "1.2.0",
-      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+      "note": "完整包保留原版文件结构，运行要求和许可请阅读包内说明及原发布页。"
+    },
+    "download": {
+      "url": "https://api.skillhub.cn/api/v1/download?slug=k12-ai-literacy-coach&version=1.2.0",
+      "version": "1.2.0",
+      "files": 83,
+      "bytes": 195197,
+      "sha256": "bae24700f17d69112c4227d46e17194c5d2719de391b211a042cca9f00fd1f4f",
+      "verified": "2026-12-11",
+      "delivery": "upstream",
+      "metadataDifferences": []
     }
   },
   {
@@ -1115,7 +1351,17 @@
       "platform": "skillhub",
       "url": "https://skillhub.cn/skills/user_0898a299/voc-teacher-ai-literacy",
       "version": "1.1.1",
-      "note": "原版文件、运行要求及授权信息请查看 SkillHub 发布页。"
+      "note": "完整包保留原版文件结构，运行要求和许可请阅读包内说明及原发布页。"
+    },
+    "download": {
+      "url": "https://api.skillhub.cn/api/v1/download?slug=voc-teacher-ai-literacy&version=1.1.1",
+      "version": "1.1.1",
+      "files": 1,
+      "bytes": 12289,
+      "sha256": "91458d459627c646eaa38c0560ab8b0cb3bc637891f11511b1528af15ea46ad3",
+      "verified": "2026-12-11",
+      "delivery": "upstream",
+      "metadataDifferences": []
     }
   }
 ]
